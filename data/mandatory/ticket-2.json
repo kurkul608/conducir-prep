@@ -1,0 +1,1495 @@
+[
+  {
+    "ticket": 2,
+    "number": "1",
+    "eliminatory": true,
+    "question_es": "La doble línea amarilla pintada en el centro de las calzadas o rutas significa:",
+    "question_ru": "Что означает двойная жёлтая линия, нанесённая по центру проезжей части или дороги?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Prohibición de adelantarse en ambos sentidos.",
+        "text_ru": "Запрет обгона в обоих направлениях."
+      },
+      {
+        "key": "B",
+        "text_es": "Sólo división de manos.",
+        "text_ru": "Только разделение направлений движения."
+      },
+      {
+        "key": "C",
+        "text_es": "Que la ruta tiene más de un carril.",
+        "text_ru": "Что на дороге больше одной полосы."
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "overtaking",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "2",
+    "eliminatory": false,
+    "question_es": "En autopista y semi- autopista, el carril izquierdo debe utilizarse para:",
+    "question_ru": "На автомагистрали и полуавтомагистрали левая полоса должна использоваться для:",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Circular a la máxima velocidad permitida y efectuar maniobras de adelantamiento.",
+        "text_ru": "Движения с максимальной разрешённой скоростью и выполнения обгона."
+      },
+      {
+        "key": "B",
+        "text_es": "Circular a la velocidad mínima permitida.",
+        "text_ru": "Движения с минимальной разрешённой скоростью."
+      },
+      {
+        "key": "C",
+        "text_es": "Circular camiones a velocidad máxima.",
+        "text_ru": "Движения грузовиков на максимальной скорости."
+      },
+      {
+        "key": "D",
+        "text_es": "Para que circulen los ciclistas.",
+        "text_ru": "Движения велосипедистов."
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "driving_rules",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "3",
+    "eliminatory": false,
+    "question_es": "En que casos se podrá realizar un adelantamiento por el lado derecho?",
+    "question_ru": "В каких случаях можно выполнить обгон справа?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "No se podrá en ningún caso",
+        "text_ru": "Ни в каком случае нельзя"
+      },
+      {
+        "key": "B",
+        "text_es": "Cuando el vehículo que circula delante indica su intención de girar a la izquierda o embotellamiento",
+        "text_ru": "Когда впереди идущий автомобиль показывает намерение повернуть налево, или при заторе"
+      },
+      {
+        "key": "C",
+        "text_es": "Cuando se encuentre un espacio amplio para hacerlo",
+        "text_ru": "Когда есть достаточно места для этого"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "overtaking",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "4",
+    "eliminatory": true,
+    "question_es": "En una rotondas la prioridad de paso le corresponde a:",
+    "question_ru": "На круговом перекрёстке приоритет имеет:",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "El vehículo que entra.",
+        "text_ru": "Автомобиль, который въезжает."
+      },
+      {
+        "key": "B",
+        "text_es": "El vehículo que va girando.",
+        "text_ru": "Автомобиль, который уже движется по кругу."
+      },
+      {
+        "key": "C",
+        "text_es": "El vehículo de mayor porte.",
+        "text_ru": "Более крупное транспортное средство."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "right_of_way",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "5",
+    "eliminatory": false,
+    "question_es": "Que indica un semáforo con luz intermitente roja?",
+    "question_ru": "Что означает светофор с мигающим красным сигналом?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Que es un cruce riesgoso y efectuar el mismo con precaución.",
+        "text_ru": "Что перекрёсток опасный и проезжать его нужно с осторожностью."
+      },
+      {
+        "key": "B",
+        "text_es": "Que es un cruce riesgoso y detener la marcha.",
+        "text_ru": "Что перекрёсток опасный и нужно остановиться."
+      },
+      {
+        "key": "C",
+        "text_es": "Que se debe girar a la izquierda.",
+        "text_ru": "Что нужно повернуть налево."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "signs",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "6",
+    "eliminatory": true,
+    "question_es": "Al aproximarse a una encrucijada la prioridad de paso le corresponderá:",
+    "question_ru": "При приближении к перекрёстку приоритет будет иметь:",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "A quien circula por la derecha.",
+        "text_ru": "Тот, кто едет справа."
+      },
+      {
+        "key": "B",
+        "text_es": "A quien circula por la izquierda.",
+        "text_ru": "Тот, кто едет слева."
+      },
+      {
+        "key": "C",
+        "text_es": "Al vehículo de mayor porte.",
+        "text_ru": "Более крупное транспортное средство."
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "right_of_way",
+    "confidence": "high",
+    "notes": "Номер «6» на фото обрезан слева, восстановлен по порядку; (*) виден."
+  },
+  {
+    "ticket": 2,
+    "number": "7",
+    "eliminatory": false,
+    "question_es": "En que caso el vehículo que viene por la derecha en una encrucijada pierda dicha prioridad:",
+    "question_ru": "В каком случае автомобиль, едущий справа на перекрёстке, теряет этот приоритет?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Cuando se haya detenido la marcha o se vaya a girar",
+        "text_ru": "Когда он остановился или собирается поворачивать"
+      },
+      {
+        "key": "B",
+        "text_es": "Cuando el otro vehículo circule a más velocidad",
+        "text_ru": "Когда другой автомобиль едет быстрее"
+      },
+      {
+        "key": "C",
+        "text_es": "Cuando el otro vehículo sea un camión",
+        "text_ru": "Когда другой автомобиль грузовик"
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "right_of_way",
+    "confidence": "medium",
+    "notes": "Текст вопроса бледный, но читается."
+  },
+  {
+    "ticket": 2,
+    "number": "8a",
+    "eliminatory": false,
+    "question_es": "Las velocidades máximas permitidas en zonas urbanas son: En calles comunes.",
+    "question_ru": "Максимальная разрешённая скорость в городе: на обычных улицах.",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "20 km/h",
+        "text_ru": "20 км/ч"
+      },
+      {
+        "key": "B",
+        "text_es": "40 km/h",
+        "text_ru": "40 км/ч"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "speed_distance",
+    "confidence": "medium",
+    "notes": "Составной вопрос 8 (пункт A). Стрелка между строками A и B, ближе к B. По закону 24.449 (ст. 51): улицы 40, проспекты 60, перекрёсток без светофора 30, у школы 20 км/ч."
+  },
+  {
+    "ticket": 2,
+    "number": "8b",
+    "eliminatory": false,
+    "question_es": "Las velocidades máximas permitidas en zonas urbanas son: En avenidas.",
+    "question_ru": "Максимальная разрешённая скорость в городе: на проспектах (авенидах).",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "40 km/h",
+        "text_ru": "40 км/ч"
+      },
+      {
+        "key": "B",
+        "text_es": "60 km/h",
+        "text_ru": "60 км/ч"
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "speed_distance",
+    "confidence": "low",
+    "notes": "Составной вопрос 8 (пункт B). Стрелка стоит на слове «avenidas», на уровне строки A (40); это противоречит закону (60). Проверить. По закону 24.449 (ст. 51): улицы 40, проспекты 60, перекрёсток без светофора 30, у школы 20 км/ч."
+  },
+  {
+    "ticket": 2,
+    "number": "8c",
+    "eliminatory": false,
+    "question_es": "Las velocidades máximas permitidas en zonas urbanas son: Al cruzar una intersección.",
+    "question_ru": "Максимальная разрешённая скорость в городе: при пересечении перекрёстка.",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "10 km/h",
+        "text_ru": "10 км/ч"
+      },
+      {
+        "key": "B",
+        "text_es": "30 km/h",
+        "text_ru": "30 км/ч"
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "speed_distance",
+    "confidence": "low",
+    "notes": "Составной вопрос 8 (пункт C). Стрелка стоит на слове «intersección», на уровне строки A (10); это противоречит закону (30). Проверить. По закону 24.449 (ст. 51): улицы 40, проспекты 60, перекрёсток без светофора 30, у школы 20 км/ч."
+  },
+  {
+    "ticket": 2,
+    "number": "8d",
+    "eliminatory": false,
+    "question_es": "Las velocidades máximas permitidas en zonas urbanas son: En proximidad de escuela.",
+    "question_ru": "Максимальная разрешённая скорость в городе: вблизи школы.",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "20 km/h",
+        "text_ru": "20 км/ч"
+      },
+      {
+        "key": "B",
+        "text_es": "40 km/h",
+        "text_ru": "40 км/ч"
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "speed_distance",
+    "confidence": "medium",
+    "notes": "Составной вопрос 8 (пункт D). Стрелка над строкой A (20), совпадает с законом. По закону 24.449 (ст. 51): улицы 40, проспекты 60, перекрёсток без светофора 30, у школы 20 км/ч."
+  },
+  {
+    "ticket": 2,
+    "number": "9",
+    "eliminatory": false,
+    "question_es": "En una encrucijada la prioridad de paso le corresponderá:",
+    "question_ru": "На перекрёстке приоритет будет иметь:",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "A los peatones.",
+        "text_ru": "Пешеходы."
+      },
+      {
+        "key": "B",
+        "text_es": "A los vehículos.",
+        "text_ru": "Транспортные средства."
+      },
+      {
+        "key": "C",
+        "text_es": "A los ciclistas.",
+        "text_ru": "Велосипедисты."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "right_of_way",
+    "confidence": "medium",
+    "notes": "Стрелка на уровне строки B. По закону на перекрёстке приоритет у пешеходов (A) — проверить."
+  },
+  {
+    "ticket": 2,
+    "number": "10",
+    "eliminatory": false,
+    "question_es": "Según lo dispone el art. 48 inc. ñ) de la ley 24.449, ¿puede un vehículo no destinado a remolque, remolcar a otros?",
+    "question_ru": "Согласно ст. 48 п. ñ) закона 24.449, может ли транспортное средство, не предназначенное для буксировки, буксировать другие?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Si.",
+        "text_ru": "Да."
+      },
+      {
+        "key": "B",
+        "text_es": "Por regla general no, solo podrá hacerlo en caso de fuerza mayor.",
+        "text_ru": "Как правило нет, только в случае форс-мажора."
+      },
+      {
+        "key": "C",
+        "text_es": "No, en ningún caso.",
+        "text_ru": "Нет, ни в каком случае."
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "documents_law",
+    "confidence": "medium",
+    "notes": "Стрелка явно у C. По тексту ст. 48 ñ) допускается исключение при форс-мажоре (B) — проверить."
+  },
+  {
+    "ticket": 2,
+    "number": "11",
+    "eliminatory": false,
+    "question_es": "Usted está a punto de volver a casa conduciendo, pero no puede encontrar los anteojos que necesita usar para conducir. ¿Qué debería hacer usted?",
+    "question_ru": "Вы собираетесь ехать домой за рулём, но не можете найти очки, которые нужны вам для вождения. Что вам следует сделать?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Conducir a casa lentamente por calles tranquilas.",
+        "text_ru": "Медленно ехать домой по тихим улицам."
+      },
+      {
+        "key": "B",
+        "text_es": "Encontrar una forma de llegar a casa sin manejar.",
+        "text_ru": "Найти способ добраться домой, не садясь за руль."
+      },
+      {
+        "key": "C",
+        "text_es": "Pedir prestados los anteojos a un amigo para volver conduciendo a casa.",
+        "text_ru": "Одолжить очки у друга, чтобы доехать домой."
+      },
+      {
+        "key": "D",
+        "text_es": "Manejar hasta su casa de noche para que las luces lo ayuden.",
+        "text_ru": "Ехать домой ночью, чтобы помогали фонари."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "health_first_aid",
+    "confidence": "medium",
+    "notes": "Стрелка между строками B и C, ближе к B; по смыслу верно B."
+  },
+  {
+    "ticket": 2,
+    "number": "12",
+    "eliminatory": false,
+    "question_es": "Hay mucha neblina y el auto que viene detrás suyo parece estar muy cerca. ¿Qué debería hacer usted?",
+    "question_ru": "Сильный туман, и машина сзади, кажется, едет слишком близко. Что вам следует сделать?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Encender sus luces de advertencia de peligro.",
+        "text_ru": "Включить аварийную сигнализацию."
+      },
+      {
+        "key": "B",
+        "text_es": "Desplazarse hacia el costado derecho y detenerse de inmediato.",
+        "text_ru": "Сместиться вправо и сразу остановиться."
+      },
+      {
+        "key": "D",
+        "text_es": "Acelerar y alejarse de él.",
+        "text_ru": "Ускориться и оторваться от него."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "driving_rules",
+    "confidence": "medium",
+    "notes": "Варианта C на листе нет (A, B, D). Стрелка между A и B, ближе к B."
+  },
+  {
+    "ticket": 2,
+    "number": "13",
+    "eliminatory": false,
+    "question_es": "¿En condiciones normales, a qué distancia mínima en tiempo circulando en zona urbana debe circular en relación al vehículo que lo antecede?",
+    "question_ru": "В обычных условиях какую минимальную дистанцию по времени нужно держать до впереди идущего автомобиля в городе?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "A una separación en tiempo de cinco segundos (5\")",
+        "text_ru": "Интервал по времени пять секунд (5\")"
+      },
+      {
+        "key": "B",
+        "text_es": "A una separación en tiempo de dos segundos (2\")",
+        "text_ru": "Интервал по времени две секунды (2\")"
+      },
+      {
+        "key": "D",
+        "text_es": "A una separación en tiempo de tres segundos (4\")",
+        "text_ru": "Интервал по времени три секунды (4\")"
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "speed_distance",
+    "confidence": "high",
+    "notes": "Варианта C на листе нет (A, B, D). В D опечатка оригинала: «tres segundos (4\")»."
+  },
+  {
+    "ticket": 2,
+    "number": "14",
+    "eliminatory": true,
+    "question_es": "La documentación obligatoria que un conductor debe exhibir al conducir un vehículo serán 4 de estos 5 documentos; Indique cuales son:",
+    "question_ru": "Обязательных документов, которые водитель должен предъявлять при управлении автомобилем, 4 из этих 5. Укажите какие:",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Licencia de conducir con la categ. Habilitante.",
+        "text_ru": "Водительское удостоверение с нужной категорией."
+      },
+      {
+        "key": "B",
+        "text_es": "Título de propiedad del vehículo.",
+        "text_ru": "Документ о праве собственности на автомобиль."
+      },
+      {
+        "key": "C",
+        "text_es": "Tarjeta verde.",
+        "text_ru": "Зелёная карточка (cédula verde)."
+      },
+      {
+        "key": "D",
+        "text_es": "Seguro.",
+        "text_ru": "Страховка."
+      },
+      {
+        "key": "E",
+        "text_es": "Revisión Técnica Obligatoria (RTO)",
+        "text_ru": "Обязательный техосмотр (RTO)."
+      }
+    ],
+    "correct": [
+      "B",
+      "D",
+      "E"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "documents_law",
+    "confidence": "low",
+    "notes": "4 стрелки: у B, D, E и ещё одна на пустой строке под E. Буквы B, D, E закрыты стрелками, восстановлены по порядку. Нужно 4 ответа; вероятно, четвёртая стрелка относится к A (права), но это не отмечено явно. Проверить."
+  },
+  {
+    "ticket": 2,
+    "number": "15",
+    "eliminatory": false,
+    "question_es": "Con que luces se identifica a un camión con acoplado en su parte posterior?",
+    "question_ru": "Какими огнями обозначается сзади грузовик с прицепом?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Dos luces blancas en sus vértices superiores.",
+        "text_ru": "Двумя белыми огнями в верхних углах."
+      },
+      {
+        "key": "B",
+        "text_es": "Tres luces rojas en la parte central superior.",
+        "text_ru": "Тремя красными огнями вверху по центру."
+      },
+      {
+        "key": "C",
+        "text_es": "Una luz verde en su parte inferior izquierda.",
+        "text_ru": "Одним зелёным огнём внизу слева."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "medium",
+    "notes": "Текст бледный, но читается."
+  },
+  {
+    "ticket": 2,
+    "number": "16",
+    "eliminatory": false,
+    "question_es": "La Estrella Amarilla es una campaña de concientización vial a nivel:",
+    "question_ru": "«Жёлтая звезда» — это кампания по безопасности дорожного движения на уровне:",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Provincial.",
+        "text_ru": "Провинциальном."
+      },
+      {
+        "key": "B",
+        "text_es": "Nacional",
+        "text_ru": "Национальном."
+      },
+      {
+        "key": "C",
+        "text_es": "Municipal.",
+        "text_ru": "Муниципальном."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "road_safety_general",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "17",
+    "eliminatory": false,
+    "question_es": "Si su vehículo se incendia... ¿Qué conducta considera usted es la más apropiada?",
+    "question_ru": "Если ваш автомобиль загорелся... какое поведение вы считаете наиболее правильным?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Sofocarlo con agua.",
+        "text_ru": "Тушить водой."
+      },
+      {
+        "key": "B",
+        "text_es": "Alejarse rápidamente y avisar a los bomberos.",
+        "text_ru": "Быстро отойти и вызвать пожарных."
+      },
+      {
+        "key": "C",
+        "text_es": "Sofocarlo con el matafuego, arena, tierra o una manta.",
+        "text_ru": "Тушить огнетушителем, песком, землёй или одеялом."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "18",
+    "eliminatory": false,
+    "question_es": "En tiempo, cuál es lo recomendado para mantener distancia del vehículo que lo precede en una autopista?",
+    "question_ru": "Какая дистанция по времени рекомендуется до впереди идущего автомобиля на автомагистрали?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "3 segundos.",
+        "text_ru": "3 секунды."
+      },
+      {
+        "key": "B",
+        "text_es": "5 segundos.",
+        "text_ru": "5 секунд."
+      },
+      {
+        "key": "C",
+        "text_es": "1 segundos.",
+        "text_ru": "1 секунда."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "speed_distance",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "19",
+    "eliminatory": true,
+    "question_es": "Donde está prohibido adelantarse?",
+    "question_ru": "Где запрещён обгон?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "En curvas y puentes.",
+        "text_ru": "На поворотах и мостах."
+      },
+      {
+        "key": "B",
+        "text_es": "En rutas.",
+        "text_ru": "На трассах."
+      },
+      {
+        "key": "C",
+        "text_es": "En zona urbana.",
+        "text_ru": "В городе."
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "overtaking",
+    "confidence": "high",
+    "notes": "Номер «19» и буквы B, C частично засвечены, восстановлены по порядку."
+  },
+  {
+    "ticket": 2,
+    "number": "20",
+    "eliminatory": false,
+    "question_es": "El titular de una licencia de conducir debe denunciar todo cambio de datos consignados en la misma, en especial el cambio de jurisdicción, en un plazo de:",
+    "question_ru": "Владелец водительского удостоверения должен сообщить о любом изменении указанных в нём данных, особенно о смене юрисдикции, в срок:",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "90 días de producido el cambio no denunciado.",
+        "text_ru": "90 дней после изменения."
+      },
+      {
+        "key": "B",
+        "text_es": "30 días de producido el cambio no denunciado.",
+        "text_ru": "30 дней после изменения."
+      },
+      {
+        "key": "C",
+        "text_es": "60 días de producido el cambio no denunciado.",
+        "text_ru": "60 дней после изменения."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "documents_law",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "21",
+    "eliminatory": false,
+    "question_es": "Es necesario utilizar las dos manos en el volante o manubrio del vehículo para manejar?",
+    "question_ru": "Нужно ли держать руль обеими руками при вождении?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "No, siempre que se sujete firmemente.",
+        "text_ru": "Нет, если держать его крепко."
+      },
+      {
+        "key": "B",
+        "text_es": "Si, debe sujetarse siempre con ambas manos.",
+        "text_ru": "Да, всегда нужно держать обеими руками."
+      },
+      {
+        "key": "C",
+        "text_es": "No, solo debe sujetarse con ambas manos para realizar el giro.",
+        "text_ru": "Нет, обеими руками нужно держать только при повороте."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "driving_rules",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "22",
+    "eliminatory": false,
+    "question_es": "La maniobra de giro puede ser causante de un siniestro si no se efectúa tomando los recaudos necesarios. Para realizar un giro debe respetar la señalización, y circular:",
+    "question_ru": "Поворот может стать причиной ДТП, если выполнять его без нужных мер предосторожности. Для поворота нужно соблюдать разметку и знаки и двигаться:",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Lo más próximo posible al vehículo que está por delante.",
+        "text_ru": "Как можно ближе к впереди идущему автомобилю."
+      },
+      {
+        "key": "B",
+        "text_es": "Desde treinta metros antes por el costado más próximo al giro a efectuar.",
+        "text_ru": "За тридцать метров до поворота по стороне, ближайшей к повороту."
+      },
+      {
+        "key": "C",
+        "text_es": "Desde cien metros antes por el costado más próximo al giro a efectuar.",
+        "text_ru": "За сто метров до поворота по стороне, ближайшей к повороту."
+      }
+    ],
+    "correct": [],
+    "answer_source": "none",
+    "image": null,
+    "category": "parking_maneuvers",
+    "confidence": "high",
+    "notes": "Отметки ответа на фото нет. По закону 24.449 (ст. 43) — за 30 м, т.е. B, но на листе не отмечено."
+  },
+  {
+    "ticket": 2,
+    "number": "23",
+    "eliminatory": false,
+    "question_es": "Indique si es verdadero o falso, las consecuencias que produce el mal estado de los amortiguadores de un vehículo:",
+    "question_ru": "Укажите, верно или неверно: последствия плохого состояния амортизаторов автомобиля:",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "La distancia de frenado aumenta y se vuelve más estable.",
+        "text_ru": "Тормозной путь увеличивается, и машина становится устойчивее."
+      },
+      {
+        "key": "B",
+        "text_es": "Los neumáticos no se desgastan.",
+        "text_ru": "Шины не изнашиваются."
+      },
+      {
+        "key": "C",
+        "text_es": "Se acentúa la inestabilidad de la dirección.",
+        "text_ru": "Усиливается неустойчивость рулевого управления."
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "answer_source": "check",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "high",
+    "notes": "Верно/неверно: у C галочка (верно), у A и B крестики (неверно)."
+  },
+  {
+    "ticket": 2,
+    "number": "24",
+    "eliminatory": false,
+    "question_es": "¿Los automotores deben tener bocina de sonoridad reglamentada?",
+    "question_ru": "Должны ли автомобили иметь звуковой сигнал установленной громкости?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "No, no existe esa obligación en la ley",
+        "text_ru": "Нет, такой обязанности в законе нет"
+      },
+      {
+        "key": "B",
+        "text_es": "Si, requieren reglamentación.",
+        "text_ru": "Да, это регламентировано."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "medium",
+    "notes": "Номер и текст вопроса бледные; номер 24 по порядку."
+  },
+  {
+    "ticket": 2,
+    "number": "25",
+    "eliminatory": false,
+    "question_es": "La seguridad pasiva de un vehículo comprende...",
+    "question_ru": "Пассивная безопасность автомобиля включает...",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "El sistema de frenos, la dirección.",
+        "text_ru": "Тормозную систему, рулевое управление."
+      },
+      {
+        "key": "C",
+        "text_es": "El cinturón de seguridad, los apoyacabezas",
+        "text_ru": "Ремень безопасности, подголовники."
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "high",
+    "notes": "На листе только два варианта, обозначены A и C."
+  },
+  {
+    "ticket": 2,
+    "number": "26",
+    "eliminatory": false,
+    "question_es": "Marque con una X las prácticas que hacen a la seguridad del vehículo:",
+    "question_ru": "Отметьте X действия, которые относятся к безопасности автомобиля:",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Revisar el agua del radiador, líquido de transmisión y de frenos, aceite, etc.",
+        "text_ru": "Проверять воду в радиаторе, трансмиссионную и тормозную жидкость, масло и т.д."
+      },
+      {
+        "key": "B",
+        "text_es": "Revisar el funcionamiento del levantavidrios",
+        "text_ru": "Проверять работу стеклоподъёмников."
+      },
+      {
+        "key": "C",
+        "text_es": "Pantalla y display de equipo de sonido",
+        "text_ru": "Экран и дисплей аудиосистемы."
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "medium",
+    "notes": "Конец варианта A («aceite, etc.») читается плохо."
+  },
+  {
+    "ticket": 2,
+    "number": "27",
+    "eliminatory": false,
+    "question_es": "¿Dónde se pinta o instala la Estrella Amarilla?",
+    "question_ru": "Где рисуют или устанавливают «Жёлтую звезду»?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "En lugares donde ocurrio un siniestro vial que ocaciono una o varias muertes",
+        "text_ru": "В местах, где произошло ДТП, в котором погиб один или несколько человек"
+      },
+      {
+        "key": "B",
+        "text_es": "En lugares reservados para estacionar.",
+        "text_ru": "В местах, отведённых для парковки."
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "road_safety_general",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "28",
+    "eliminatory": false,
+    "question_es": "Cuál es el objeto y la función de los elementos de seguridad pasiva?",
+    "question_ru": "Какова цель и функция элементов пассивной безопасности?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Soluciones técnicas y elementos que hacen distendida y confortable la conducción.",
+        "text_ru": "Технические решения и элементы, делающие вождение спокойным и комфортным."
+      },
+      {
+        "key": "B",
+        "text_es": "Reducir al máximo los daños cuando el accidente es inevitable.",
+        "text_ru": "Максимально снизить ущерб, когда авария неизбежна."
+      },
+      {
+        "key": "C",
+        "text_es": "Aspira a evitar al máximo los accidentes.",
+        "text_ru": "Стремится максимально предотвратить аварии."
+      }
+    ],
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "29",
+    "eliminatory": false,
+    "question_es": "Que colores identifican a las señales de REGLAMENTACION?",
+    "question_ru": "Какие цвета у запрещающих/предписывающих знаков (REGLAMENTACIÓN)?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Las de color Azul, blanco y rojo.",
+        "text_ru": "Синий, белый и красный."
+      },
+      {
+        "key": "B",
+        "text_es": "Las de color amarillo y negro.",
+        "text_ru": "Жёлтый и чёрный."
+      },
+      {
+        "key": "C",
+        "text_es": "Las de color Blanco, verde y azul.",
+        "text_ru": "Белый, зелёный и синий."
+      }
+    ],
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "signs",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "30",
+    "eliminatory": false,
+    "question_es": "Cuál es el orden correcto de prioridad de las señales que se enumeran a continuación?",
+    "question_ru": "Каков правильный порядок приоритета перечисленных сигналов?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Señales de los agentes, marcas viales y disposición de ley.",
+        "text_ru": "Сигналы регулировщиков, дорожная разметка, нормы закона."
+      },
+      {
+        "key": "B",
+        "text_es": "Marcas viales, disposición de ley y señales de los agentes.",
+        "text_ru": "Дорожная разметка, нормы закона, сигналы регулировщиков."
+      },
+      {
+        "key": "C",
+        "text_es": "Señales de los agentes, disposición de ley y marcas viales",
+        "text_ru": "Сигналы регулировщиков, нормы закона, дорожная разметка."
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "signs",
+    "confidence": "medium",
+    "notes": "Стрелка между B и C, ближе к C. По закону 24.449 порядок: агенты, знаки, разметка, закон (ближе к A) — проверить."
+  },
+  {
+    "ticket": 2,
+    "number": "31",
+    "eliminatory": false,
+    "question_es": "¿Qué significa la estrella amarilla?",
+    "question_ru": "Что означает жёлтая звезда?",
+    "options": [
+      {
+        "key": "A",
+        "text_es": "Estación de servicio próxima",
+        "text_ru": "Рядом заправка"
+      },
+      {
+        "key": "B",
+        "text_es": "Ruta operada por un concesionario privado",
+        "text_ru": "Дорога обслуживается частным концессионером"
+      },
+      {
+        "key": "C",
+        "text_es": "Lugar donde murió una persona por un siniestro vial",
+        "text_ru": "Место, где человек погиб в ДТП"
+      }
+    ],
+    "correct": [
+      "C"
+    ],
+    "answer_source": "arrow",
+    "image": "img/t2-q31.jpg",
+    "category": "road_safety_general",
+    "confidence": "high",
+    "notes": "Над вопросом нарисована звезда."
+  },
+  {
+    "ticket": 2,
+    "number": "32",
+    "eliminatory": false,
+    "question_es": "Determine cuál de estas señales indica prohibido pasar sin detenerse.",
+    "question_ru": "Определите, какой из этих знаков означает: запрещено проезжать без остановки.",
+    "options": [
+      {
+        "key": "1",
+        "text_es": "Límite de peso 4 tns",
+        "text_ru": "Ограничение массы 4 т"
+      },
+      {
+        "key": "2",
+        "text_es": "Círculo con barra horizontal (contramano)",
+        "text_ru": "Круг с горизонтальной полосой (въезд запрещён)"
+      },
+      {
+        "key": "3",
+        "text_es": "Círculo negro con barra blanca (contramano)",
+        "text_ru": "Чёрный круг с белой полосой (въезд запрещён)"
+      },
+      {
+        "key": "4",
+        "text_es": "Círculo tachado con flechas (prohibición)",
+        "text_ru": "Перечёркнутый круг со стрелками (запрет)"
+      },
+      {
+        "key": "5",
+        "text_es": "Señal de PARE",
+        "text_ru": "Знак STOP (PARE)"
+      }
+    ],
+    "correct": [
+      "5"
+    ],
+    "answer_source": "arrow",
+    "image": "img/t2-q32.jpg",
+    "category": "signs",
+    "confidence": "medium",
+    "notes": "Номер вопроса на фото не виден (обрез/засвет), восстановлен по порядку. Описание знака 4 приблизительное."
+  },
+  {
+    "ticket": 2,
+    "number": "33",
+    "eliminatory": false,
+    "question_es": "Determine cuál de estas señales indica incorporación de tránsito lateral.",
+    "question_ru": "Определите, какой из этих знаков означает: примыкание бокового движения.",
+    "options": [
+      {
+        "key": "1",
+        "text_es": "Círculo con flecha a la derecha (sentido obligatorio)",
+        "text_ru": "Круг со стрелкой направо (обязательное направление)"
+      },
+      {
+        "key": "2",
+        "text_es": "Rombo con bifurcación en Y",
+        "text_ru": "Ромб с Y-развилкой"
+      },
+      {
+        "key": "3",
+        "text_es": "Rombo con incorporación de carril lateral",
+        "text_ru": "Ромб с примыканием боковой полосы"
+      },
+      {
+        "key": "4",
+        "text_es": "Rombo con cruce (+)",
+        "text_ru": "Ромб с перекрёстком (+)"
+      },
+      {
+        "key": "5",
+        "text_es": "Flecha y chevrones (curva peligrosa)",
+        "text_ru": "Стрелка и шевроны (опасный поворот)"
+      }
+    ],
+    "correct": [
+      "3"
+    ],
+    "answer_source": "arrow",
+    "image": "img/t2-q33.jpg",
+    "category": "signs",
+    "confidence": "high",
+    "notes": "Номер вопроса на фото не виден (обрез/засвет), восстановлен по порядку."
+  },
+  {
+    "ticket": 2,
+    "number": "34",
+    "eliminatory": false,
+    "question_es": "Determine cuál de estas señales indica calzada dividida.",
+    "question_ru": "Определите, какой из этих знаков означает: разделённая проезжая часть.",
+    "options": [
+      {
+        "key": "1",
+        "text_es": "Rombo con cruce lateral",
+        "text_ru": "Ромб с боковым примыканием"
+      },
+      {
+        "key": "2",
+        "text_es": "Rombo con flechas separadas (calzada dividida)",
+        "text_ru": "Ромб с разделёнными стрелками (разделённая проезжая часть)"
+      },
+      {
+        "key": "3",
+        "text_es": "Círculo con flechas arriba/abajo (doble mano)",
+        "text_ru": "Круг со стрелками вверх/вниз (двустороннее движение)"
+      },
+      {
+        "key": "4",
+        "text_es": "Cuadrado negro de autopista",
+        "text_ru": "Чёрный квадрат «автомагистраль»"
+      },
+      {
+        "key": "5",
+        "text_es": "Rombo con bifurcación en Y",
+        "text_ru": "Ромб с Y-развилкой"
+      }
+    ],
+    "correct": [
+      "2"
+    ],
+    "answer_source": "arrow",
+    "image": "img/t2-q34.jpg",
+    "category": "signs",
+    "confidence": "high",
+    "notes": "Номер вопроса на фото не виден (обрез/засвет), восстановлен по порядку."
+  },
+  {
+    "ticket": 2,
+    "number": "35",
+    "eliminatory": false,
+    "question_es": "Determine cuál de estas señales indica dirección permitida.",
+    "question_ru": "Определите, какой из этих знаков означает: разрешённое направление.",
+    "options": [
+      {
+        "key": "1",
+        "text_es": "Rombo oscuro con cruce",
+        "text_ru": "Тёмный ромб с перекрёстком"
+      },
+      {
+        "key": "2",
+        "text_es": "Rombo con curva a la izquierda",
+        "text_ru": "Ромб с поворотом налево"
+      },
+      {
+        "key": "3",
+        "text_es": "Círculo negro con flecha a la derecha",
+        "text_ru": "Чёрный круг со стрелкой направо"
+      },
+      {
+        "key": "4",
+        "text_es": "Cuadrado negro con calle en T",
+        "text_ru": "Чёрный квадрат с T-образной улицей"
+      },
+      {
+        "key": "5",
+        "text_es": "Cuadrado negro de calle sin salida",
+        "text_ru": "Чёрный квадрат «тупик»"
+      }
+    ],
+    "correct": [
+      "3"
+    ],
+    "answer_source": "arrow",
+    "image": "img/t2-q35.jpg",
+    "category": "signs",
+    "confidence": "high",
+    "notes": "Номер вопроса на фото не виден (обрез/засвет), восстановлен по порядку."
+  },
+  {
+    "ticket": 2,
+    "number": "36",
+    "eliminatory": false,
+    "question_es": "Determine cuál de estas señales indica puente angosto.",
+    "question_ru": "Определите, какой из этих знаков означает: узкий мост.",
+    "options": [
+      {
+        "key": "1",
+        "text_es": "Cuadrado negro de autopista con cruce",
+        "text_ru": "Чёрный квадрат автомагистрали с пересечением"
+      },
+      {
+        "key": "2",
+        "text_es": "Cuadrado negro de autopista",
+        "text_ru": "Чёрный квадрат «автомагистраль»"
+      },
+      {
+        "key": "3",
+        "text_es": "Rombo con túnel",
+        "text_ru": "Ромб «тоннель»"
+      },
+      {
+        "key": "4",
+        "text_es": "Rombo con estrechamiento de calzada",
+        "text_ru": "Ромб «сужение дороги»"
+      },
+      {
+        "key": "5",
+        "text_es": "Rombo con puente angosto )(",
+        "text_ru": "Ромб «узкий мост» )("
+      }
+    ],
+    "correct": [
+      "5"
+    ],
+    "answer_source": "arrow",
+    "image": "img/t2-q36.jpg",
+    "category": "signs",
+    "confidence": "high",
+    "notes": "Номер вопроса на фото не виден (обрез/засвет), восстановлен по порядку."
+  },
+  {
+    "ticket": 2,
+    "number": "37",
+    "eliminatory": false,
+    "question_es": "Determine cuál de estas señales indica límite de velocidad máxima.",
+    "question_ru": "Определите, какой из этих знаков означает: ограничение максимальной скорости.",
+    "options": [
+      {
+        "key": "1",
+        "text_es": "Límite de peso 4 tns",
+        "text_ru": "Ограничение массы 4 т"
+      },
+      {
+        "key": "2",
+        "text_es": "Altura máxima 4,10 m",
+        "text_ru": "Ограничение высоты 4,10 м"
+      },
+      {
+        "key": "3",
+        "text_es": "Ancho máximo 3 m",
+        "text_ru": "Ограничение ширины 3 м"
+      },
+      {
+        "key": "4",
+        "text_es": "Círculo con 90 (velocidad máxima)",
+        "text_ru": "Круг с цифрой 90 (максимальная скорость)"
+      },
+      {
+        "key": "5",
+        "text_es": "Círculo oscuro con 35 (velocidad mínima)",
+        "text_ru": "Тёмный круг с 35 (минимальная скорость)"
+      }
+    ],
+    "correct": [
+      "4"
+    ],
+    "answer_source": "arrow",
+    "image": "img/t2-q37.jpg",
+    "category": "signs",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "38",
+    "eliminatory": false,
+    "question_es": "Determine cuál de estas señales indica fin de calzada resbaladiza.",
+    "question_ru": "Определите, какой из этих знаков означает: конец скользкой дороги.",
+    "options": [
+      {
+        "key": "1",
+        "text_es": "Cuadrado negro de autopista",
+        "text_ru": "Чёрный квадрат «автомагистраль»"
+      },
+      {
+        "key": "2",
+        "text_es": "Rombo de calzada resbaladiza tachado",
+        "text_ru": "Перечёркнутый ромб «скользкая дорога»"
+      },
+      {
+        "key": "3",
+        "text_es": "Rombo tachado con otro símbolo",
+        "text_ru": "Перечёркнутый ромб с другим символом"
+      },
+      {
+        "key": "4",
+        "text_es": "Rombo de calzada resbaladiza",
+        "text_ru": "Ромб «скользкая дорога»"
+      },
+      {
+        "key": "5",
+        "text_es": "Círculo tachado con flecha de giro/cambio de carril",
+        "text_ru": "Перечёркнутый круг со стрелкой поворота/перестроения"
+      }
+    ],
+    "correct": [
+      "2"
+    ],
+    "answer_source": "arrow",
+    "image": "img/t2-q38.jpg",
+    "category": "signs",
+    "confidence": "medium",
+    "notes": "Описание знака 3 неточное (символ плохо виден)."
+  },
+  {
+    "ticket": 2,
+    "number": "39",
+    "eliminatory": false,
+    "question_es": "Determine cuál de estas señales indica cruce de peatones.",
+    "question_ru": "Определите, какой из этих знаков означает: пешеходный переход.",
+    "options": [
+      {
+        "key": "1",
+        "text_es": "Rombo con niños jugando",
+        "text_ru": "Ромб «дети»"
+      },
+      {
+        "key": "2",
+        "text_es": "Triángulo con peatón sobre senda peatonal",
+        "text_ru": "Треугольник с пешеходом на переходе"
+      },
+      {
+        "key": "3",
+        "text_es": "Rombo con jinete a caballo",
+        "text_ru": "Ромб «всадник»"
+      },
+      {
+        "key": "4",
+        "text_es": "Rombo con ciclista",
+        "text_ru": "Ромб «велосипедист»"
+      },
+      {
+        "key": "5",
+        "text_es": "Rombo con persona con bandera (hombres trabajando)",
+        "text_ru": "Ромб с человеком с флажком (дорожные работы)"
+      }
+    ],
+    "correct": [
+      "2"
+    ],
+    "answer_source": "arrow",
+    "image": "img/t2-q39.jpg",
+    "category": "signs",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "40",
+    "eliminatory": false,
+    "question_es": "Determine cuál de estas señales indica no estacionar.",
+    "question_ru": "Определите, какой из этих знаков означает: стоянка запрещена.",
+    "options": [
+      {
+        "key": "1",
+        "text_es": "Círculo tachado con vehículo remolcado",
+        "text_ru": "Перечёркнутый круг с буксируемым ТС"
+      },
+      {
+        "key": "2",
+        "text_es": "Círculo tachado con moto",
+        "text_ru": "Перечёркнутый круг с мотоциклом"
+      },
+      {
+        "key": "3",
+        "text_es": "Círculo tachado con auto",
+        "text_ru": "Перечёркнутый круг с автомобилем"
+      },
+      {
+        "key": "4",
+        "text_es": "Círculo tachado con letra E",
+        "text_ru": "Перечёркнутый круг с буквой E"
+      },
+      {
+        "key": "5",
+        "text_es": "Círculo tachado con bicicleta",
+        "text_ru": "Перечёркнутый круг с велосипедом"
+      }
+    ],
+    "correct": [
+      "4"
+    ],
+    "answer_source": "arrow",
+    "image": "img/t2-q40.jpg",
+    "category": "signs",
+    "confidence": "high",
+    "notes": ""
+  },
+  {
+    "ticket": 2,
+    "number": "41",
+    "eliminatory": false,
+    "question_es": "Determine cuál de estas señales indica puerto sanitario.",
+    "question_ru": "Определите, какой из этих знаков означает: медпункт.",
+    "options": [
+      {
+        "key": "1",
+        "text_es": "Rombo con cruce (+)",
+        "text_ru": "Ромб с перекрёстком (+)"
+      },
+      {
+        "key": "2",
+        "text_es": "Rectángulo negro con cruz blanca (puesto sanitario)",
+        "text_ru": "Чёрный прямоугольник с белым крестом (медпункт)"
+      },
+      {
+        "key": "3",
+        "text_es": "Cruz de San Andrés (paso a nivel)",
+        "text_ru": "Андреевский крест (ж/д переезд)"
+      },
+      {
+        "key": "4",
+        "text_es": "Rombo con ambulancia",
+        "text_ru": "Ромб со скорой помощью"
+      },
+      {
+        "key": "5",
+        "text_es": "Círculo con camión y 20 m (distancia mínima)",
+        "text_ru": "Круг с грузовиком и 20 м (минимальная дистанция)"
+      }
+    ],
+    "correct": [
+      "2"
+    ],
+    "answer_source": "arrow",
+    "image": "img/t2-q41.jpg",
+    "category": "signs",
+    "confidence": "high",
+    "notes": "В оригинале опечатка «puerto sanitario» (puesto sanitario)."
+  }
+]

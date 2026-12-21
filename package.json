@@ -1,0 +1,14 @@
+{
+  "name": "conducir-prep",
+  "private": true,
+  "description": "Study app for the Argentine driving license theory exam: Spanish questions with Russian translations, answer history and weak-topic stats.",
+  "scripts": {
+    "parse:pdf": "uv run --with pymupdf python scripts/parse_pdf.py",
+    "seed": "pnpm --filter server seed",
+    "dev": "pnpm --parallel -r dev",
+    "build": "pnpm --filter web build",
+    "start": "pnpm --filter server start",
+    "test": "pnpm --filter server test",
+    "typecheck": "pnpm -r typecheck"
+  }
+}

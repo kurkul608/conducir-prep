@@ -1,0 +1,659 @@
+{
+  "_comment": "Manual fixes applied on top of the parsed PDF by scripts/parse_pdf.py. Keys are question numbers.",
+  "110": {
+    "options": {
+      "C": {
+        "text_ru": "Да, потому что он показал сигнал маневра."
+      }
+    },
+    "category": "right_of_way"
+  },
+  "144": {
+    "options": {
+      "C": {
+        "text_ru": "30 километров в час."
+      }
+    },
+    "category": "speed_distance",
+    "caba": true,
+    "notes": "Ответ под вопросом: По ст. 51 закона 24.449 на городских перекрестках без светофора предел 30 км/ч без отдельного значения для проспектов; 40 км/ч, видимо, норма CABA.",
+    "confidence": "medium"
+  },
+  "418": {
+    "options": {
+      "A": {
+        "text_ru": "Не должен превышать половину квартала."
+      }
+    },
+    "category": "parking_maneuvers"
+  },
+  "3": {
+    "images": [],
+    "notes": "В PDF у этого вопроса стоит картинка от вопроса 2 (A/B/C транспорт), к вопросу она не относится."
+  },
+  "1": {
+    "category": "road_safety_general"
+  },
+  "2": {
+    "category": "road_safety_general",
+    "caba": true
+  },
+  "6": {
+    "category": "vulnerable_users"
+  },
+  "10": {
+    "caba": true
+  },
+  "13": {
+    "category": "vulnerable_users"
+  },
+  "14": {
+    "category": "vulnerable_users"
+  },
+  "15": {
+    "category": "vulnerable_users"
+  },
+  "22": {
+    "category": "right_of_way"
+  },
+  "23": {
+    "category": "right_of_way",
+    "options": {
+      "B": {
+        "text_ru": "Мигнуть фарами, чтобы показать своё преимущественное право движения."
+      }
+    }
+  },
+  "25": {
+    "category": "signs"
+  },
+  "26": {
+    "caba": true
+  },
+  "27": {
+    "category": "driving_rules",
+    "caba": true
+  },
+  "28": {
+    "caba": true
+  },
+  "29": {
+    "caba": true,
+    "options": {
+      "A": {
+        "text_ru": "Пересечение с линией Metrobús (выделенной автобусной полосой)."
+      }
+    }
+  },
+  "31": {
+    "category": "driving_rules",
+    "caba": true
+  },
+  "33": {
+    "caba": true
+  },
+  "34": {
+    "category": "vulnerable_users",
+    "caba": true
+  },
+  "35": {
+    "caba": true
+  },
+  "36": {
+    "caba": true
+  },
+  "37": {
+    "caba": true
+  },
+  "40": {
+    "category": "signs"
+  },
+  "42": {
+    "category": "vulnerable_users"
+  },
+  "43": {
+    "category": "vulnerable_users"
+  },
+  "44": {
+    "category": "road_safety_general"
+  },
+  "45": {
+    "caba": true
+  },
+  "46": {
+    "category": "road_safety_general",
+    "caba": true
+  },
+  "50": {
+    "caba": true
+  },
+  "51": {
+    "caba": true
+  },
+  "52": {
+    "caba": true
+  },
+  "53": {
+    "caba": true
+  },
+  "55": {
+    "caba": true,
+    "notes": "Ответ под вопросом: В Неукене «Alcohol Cero» 0,0 г/л для всех водителей бессрочно (закон 3384), ограничение не связано с 2 годами стажа.",
+    "confidence": "medium"
+  },
+  "57": {
+    "caba": true,
+    "notes": "В PDF ответ A (0,5 g/l, правило CABA). В Неукене с 2023 действует «Alcohol Cero» (закон 3384), поэтому здесь B (0,0), как и в билете 3 №6.",
+    "correct": [
+      "B"
+    ],
+    "confidence": "medium"
+  },
+  "62": {
+    "category": "road_safety_general"
+  },
+  "66": {
+    "category": "road_safety_general"
+  },
+  "68": {
+    "options": {
+      "B": {
+        "text_ru": "Остановиться и ждать указания регулировщика (сотрудника дорожной полиции), чтобы продолжить движение."
+      }
+    }
+  },
+  "71": {
+    "options": {
+      "C": {
+        "text_ru": "Остановиться и ждать, пока шлагбаум поднимется, за исключением случаев, когда указание дает регулировщик (сотрудник дорожной полиции), так как это единственный уполномоченный орган."
+      }
+    }
+  },
+  "76": {
+    "category": "right_of_way"
+  },
+  "80": {
+    "caba": true
+  },
+  "81": {
+    "category": "signs",
+    "caba": true
+  },
+  "82": {
+    "caba": true
+  },
+  "90": {
+    "category": "right_of_way"
+  },
+  "94": {
+    "category": "right_of_way"
+  },
+  "95": {
+    "category": "right_of_way"
+  },
+  "96": {
+    "category": "right_of_way"
+  },
+  "97": {
+    "category": "right_of_way"
+  },
+  "98": {
+    "category": "right_of_way"
+  },
+  "101": {
+    "category": "right_of_way",
+    "caba": true,
+    "notes": "Ответ под вопросом: По ст. 41 закона 24.449 приоритет у едущего справа; приоритета проспекта среди исключений нет, это норма Кодекса CABA (закон 2148).",
+    "confidence": "medium"
+  },
+  "106": {
+    "category": "right_of_way"
+  },
+  "107": {
+    "caba": true,
+    "notes": "Ответ под вопросом: По ст. 41 закона 24.449 приоритет у едущего справа; приоритета проспекта среди исключений нет, это норма Кодекса CABA (закон 2148).",
+    "confidence": "medium"
+  },
+  "111": {
+    "category": "right_of_way"
+  },
+  "117": {
+    "category": "overtaking"
+  },
+  "120": {
+    "category": "overtaking"
+  },
+  "125": {
+    "category": "driving_rules"
+  },
+  "127": {
+    "category": "driving_rules"
+  },
+  "128": {
+    "category": "driving_rules",
+    "caba": true
+  },
+  "129": {
+    "category": "driving_rules",
+    "caba": true
+  },
+  "135": {
+    "caba": true
+  },
+  "136": {
+    "caba": true
+  },
+  "137": {
+    "caba": true
+  },
+  "141": {
+    "caba": true
+  },
+  "142": {
+    "caba": true
+  },
+  "143": {
+    "category": "speed_distance"
+  },
+  "149": {
+    "category": "parking_maneuvers"
+  },
+  "151": {
+    "category": "parking_maneuvers"
+  },
+  "153": {
+    "category": "parking_maneuvers"
+  },
+  "154": {
+    "category": "parking_maneuvers"
+  },
+  "156": {
+    "category": "parking_maneuvers"
+  },
+  "157": {
+    "caba": true
+  },
+  "158": {
+    "caba": true
+  },
+  "159": {
+    "caba": true
+  },
+  "161": {
+    "category": "parking_maneuvers"
+  },
+  "162": {
+    "caba": true
+  },
+  "164": {
+    "options": {
+      "A": {
+        "text_ru": "За воображаемым продолжением линии срезанного угла здания (очавы), чтобы угол оставался свободным и не мешал обзору водителей."
+      }
+    }
+  },
+  "165": {
+    "category": "parking_maneuvers"
+  },
+  "172": {
+    "category": "vehicle_safety"
+  },
+  "173": {
+    "category": "vehicle_safety"
+  },
+  "174": {
+    "question_ru": "Допустимы ли такие сигналы рукой?",
+    "options": {
+      "A": {
+        "text_ru": "Как дополнение к аварийной сигнализации и/или в чрезвычайной ситуации."
+      }
+    }
+  },
+  "175": {
+    "category": "vehicle_safety"
+  },
+  "178": {
+    "category": "vehicle_safety"
+  },
+  "193": {
+    "category": "vehicle_safety"
+  },
+  "194": {
+    "category": "road_safety_general"
+  },
+  "195": {
+    "category": "road_safety_general"
+  },
+  "196": {
+    "category": "driving_rules",
+    "notes": "Ответ под вопросом: По ст. 48 inc. x закона 24.449 буксировать может только спецтранспорт, но другие авто могут в случае форс-мажора жесткой сцепкой; ответ «только спецтранспорт» строже национального закона (верен для CABA/автомагистрали).",
+    "confidence": "medium"
+  },
+  "197": {
+    "category": "driving_rules",
+    "notes": "Ответ под вопросом: По ст. 48 inc. x закона 24.449 буксировать может только спецтранспорт, но другие авто могут в случае форс-мажора жесткой сцепкой; ответ «только спецтранспорт» строже национального закона (верен для CABA/автомагистрали).",
+    "confidence": "medium"
+  },
+  "198": {
+    "category": "driving_rules",
+    "caba": true
+  },
+  "199": {
+    "category": "driving_rules",
+    "caba": true
+  },
+  "202": {
+    "category": "vehicle_safety"
+  },
+  "203": {
+    "category": "vehicle_safety"
+  },
+  "204": {
+    "category": "vehicle_safety"
+  },
+  "205": {
+    "category": "vehicle_safety"
+  },
+  "206": {
+    "category": "vehicle_safety"
+  },
+  "207": {
+    "category": "vehicle_safety"
+  },
+  "208": {
+    "category": "vehicle_safety"
+  },
+  "211": {
+    "category": "vehicle_safety",
+    "caba": true
+  },
+  "212": {
+    "category": "vehicle_safety"
+  },
+  "213": {
+    "category": "vehicle_safety"
+  },
+  "216": {
+    "category": "vehicle_safety"
+  },
+  "217": {
+    "category": "vehicle_safety"
+  },
+  "239": {
+    "question_ru": "Определите, что означает следующий вертикальный знак:"
+  },
+  "264": {
+    "options": {
+      "C": {
+        "text_ru": "Начало полуавтомагистрали."
+      }
+    }
+  },
+  "265": {
+    "options": {
+      "B": {
+        "text_ru": "Конец трассы."
+      }
+    }
+  },
+  "267": {
+    "category": "road_safety_general"
+  },
+  "277": {
+    "category": "road_safety_general",
+    "caba": true
+  },
+  "278": {
+    "category": "road_safety_general"
+  },
+  "284": {
+    "category": "road_safety_general"
+  },
+  "286": {
+    "category": "road_safety_general"
+  },
+  "288": {
+    "category": "vulnerable_users"
+  },
+  "289": {
+    "caba": true
+  },
+  "291": {
+    "category": "road_safety_general"
+  },
+  "292": {
+    "category": "road_safety_general"
+  },
+  "298": {
+    "caba": true
+  },
+  "300": {
+    "category": "vulnerable_users"
+  },
+  "302": {
+    "category": "vulnerable_users"
+  },
+  "303": {
+    "category": "vulnerable_users"
+  },
+  "304": {
+    "caba": true
+  },
+  "307": {
+    "category": "vulnerable_users"
+  },
+  "309": {
+    "category": "road_safety_general"
+  },
+  "310": {
+    "category": "documents_law"
+  },
+  "311": {
+    "category": "documents_law"
+  },
+  "312": {
+    "category": "documents_law"
+  },
+  "314": {
+    "category": "health_first_aid"
+  },
+  "315": {
+    "category": "health_first_aid"
+  },
+  "316": {
+    "category": "health_first_aid"
+  },
+  "317": {
+    "category": "health_first_aid"
+  },
+  "323": {
+    "caba": true
+  },
+  "325": {
+    "category": "documents_law",
+    "question_ru": "В случае выявления нарушения, может ли инспектор дорожного движения изъять водительское удостоверение?"
+  },
+  "326": {
+    "caba": true
+  },
+  "327": {
+    "category": "documents_law",
+    "caba": true,
+    "notes": "Ответ под вопросом: Срок 2 года для статуса начинающего взят из правил CABA; по национальным правилам (Закон 24.449) действуют другие условия, для Неукена проверить в местной дирекции лицензий.",
+    "confidence": "medium"
+  },
+  "332": {
+    "category": "documents_law"
+  },
+  "333": {
+    "category": "documents_law"
+  },
+  "335": {
+    "caba": true
+  },
+  "336": {
+    "caba": true
+  },
+  "346": {
+    "category": "alcohol_drugs"
+  },
+  "351": {
+    "category": "health_first_aid"
+  },
+  "352": {
+    "category": "health_first_aid"
+  },
+  "353": {
+    "category": "health_first_aid"
+  },
+  "357": {
+    "category": "health_first_aid"
+  },
+  "358": {
+    "category": "health_first_aid"
+  },
+  "361": {
+    "category": "health_first_aid"
+  },
+  "362": {
+    "category": "health_first_aid"
+  },
+  "365": {
+    "category": "signs"
+  },
+  "366": {
+    "category": "documents_law"
+  },
+  "368": {
+    "question_ru": "Временная сигнализация (знаки) имеет нормативный приоритет над светофорами, если она изменяет обычный режим использования дороги."
+  },
+  "376": {
+    "category": "right_of_way",
+    "caba": true,
+    "notes": "Ответ под вопросом: По национальному закону 24.449 (ст. 41) на нерегулируемом перекрестке приоритет у едущего справа (вариант C); порядок «проспект > улица > переулок» действует только в CABA.",
+    "confidence": "medium"
+  },
+  "377": {
+    "category": "right_of_way"
+  },
+  "384": {
+    "category": "overtaking"
+  },
+  "385": {
+    "caba": true
+  },
+  "387": {
+    "category": "overtaking"
+  },
+  "393": {
+    "category": "parking_maneuvers",
+    "caba": true
+  },
+  "394": {
+    "category": "parking_maneuvers"
+  },
+  "398": {
+    "caba": true
+  },
+  "399": {
+    "category": "speed_distance",
+    "caba": true
+  },
+  "403": {
+    "caba": true,
+    "notes": "Ответ под вопросом: По национальному закону 24.449 (ст. 51, п. e) у школ в часы входа и выхода предел 20 км/ч; ответ C взят из закона CABA 2148.",
+    "confidence": "medium"
+  },
+  "404": {
+    "caba": true
+  },
+  "406": {
+    "category": "speed_distance"
+  },
+  "414": {
+    "category": "parking_maneuvers"
+  },
+  "420": {
+    "category": "parking_maneuvers"
+  },
+  "421": {
+    "category": "parking_maneuvers"
+  },
+  "424": {
+    "caba": true
+  },
+  "425": {
+    "category": "vehicle_safety",
+    "caba": true
+  },
+  "433": {
+    "category": "driving_rules"
+  },
+  "434": {
+    "category": "driving_rules"
+  },
+  "435": {
+    "category": "driving_rules"
+  },
+  "436": {
+    "category": "road_safety_general"
+  },
+  "437": {
+    "category": "road_safety_general",
+    "question_ru": "Превентивное или упреждающее вождение исходит из того, что все мы можем совершать ошибки, несмотря на знание правил и государственные кампании по повышению осведомленности."
+  },
+  "438": {
+    "category": "road_safety_general"
+  },
+  "439": {
+    "category": "road_safety_general"
+  },
+  "441": {
+    "category": "vehicle_safety"
+  },
+  "442": {
+    "category": "vehicle_safety"
+  },
+  "443": {
+    "category": "vehicle_safety"
+  },
+  "444": {
+    "category": "vehicle_safety"
+  },
+  "445": {
+    "category": "vehicle_safety"
+  },
+  "446": {
+    "category": "vehicle_safety",
+    "caba": true
+  },
+  "450": {
+    "category": "vehicle_safety"
+  },
+  "451": {
+    "category": "driving_rules"
+  },
+  "452": {
+    "category": "vehicle_safety"
+  },
+  "454": {
+    "category": "vehicle_safety"
+  },
+  "455": {
+    "category": "vehicle_safety",
+    "caba": true
+  },
+  "458": {
+    "category": "vehicle_safety",
+    "caba": true,
+    "notes": "Ответ под вопросом: По национальному закону 24.449 (ст. 40, п. g) на заднем сиденье должны ездить дети до 10 лет; 12 лет это норма закона CABA 2148.",
+    "confidence": "medium"
+  },
+  "459": {
+    "category": "vehicle_safety"
+  },
+  "460": {
+    "category": "vehicle_safety",
+    "caba": true
+  }
+}

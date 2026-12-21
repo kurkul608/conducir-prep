@@ -125,6 +125,15 @@ export default function App() {
             ]}
           />
           <Chips
+            label="Регион"
+            value={filters.caba}
+            onChange={(caba) => setFilters((f) => ({ ...f, caba }))}
+            choices={[
+              { value: 'hide', label: 'Без CABA' },
+              { value: 'only', label: 'Только CABA' },
+            ]}
+          />
+          <Chips
             label="Тема"
             value={filters.category}
             onChange={(category) => setFilters((f) => ({ ...f, category }))}

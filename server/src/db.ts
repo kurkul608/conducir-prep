@@ -29,7 +29,8 @@ db.exec(`
     category      TEXT NOT NULL,
     eliminatory   INTEGER NOT NULL DEFAULT 0,
     notes         TEXT NOT NULL DEFAULT '',
-    review        INTEGER NOT NULL DEFAULT 0 -- transcription not fully sure, check against the sheet
+    review        INTEGER NOT NULL DEFAULT 0, -- transcription not fully sure, check against the sheet
+    caba          INTEGER NOT NULL DEFAULT 0  -- only relevant in Buenos Aires city (CABA)
   );
 
   CREATE TABLE IF NOT EXISTS answers (
@@ -43,3 +44,7 @@ db.exec(`
 
   CREATE INDEX IF NOT EXISTS answers_question ON answers(question_id);
 `)
+
+// columns added after the first release
+const columns = (db.prepare('PRAGMA table_info(questions)').all() as { name: string }[]).map((c) => c.name)
+if (!columns.includes('caba')) db.exec('ALTER TABLE questions ADD COLUMN caba INTEGER NOT NULL DEFAULT 0')

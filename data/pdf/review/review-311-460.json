@@ -1,0 +1,279 @@
+[
+  {
+    "number": "311",
+    "category": "documents_law"
+  },
+  {
+    "number": "312",
+    "category": "documents_law"
+  },
+  {
+    "number": "314",
+    "category": "health_first_aid"
+  },
+  {
+    "number": "315",
+    "category": "health_first_aid"
+  },
+  {
+    "number": "316",
+    "category": "health_first_aid"
+  },
+  {
+    "number": "317",
+    "category": "health_first_aid"
+  },
+  {
+    "number": "323",
+    "caba": true
+  },
+  {
+    "number": "325",
+    "category": "documents_law",
+    "ru_fix": {
+      "question_ru": "В случае выявления нарушения, может ли инспектор дорожного движения изъять водительское удостоверение?"
+    }
+  },
+  {
+    "number": "326",
+    "caba": true
+  },
+  {
+    "number": "327",
+    "category": "documents_law",
+    "caba": true,
+    "answer_doubt": "Срок 2 года для статуса начинающего взят из правил CABA; по национальным правилам (Закон 24.449) действуют другие условия, для Неукена проверить в местной дирекции лицензий."
+  },
+  {
+    "number": "332",
+    "category": "documents_law"
+  },
+  {
+    "number": "333",
+    "category": "documents_law"
+  },
+  {
+    "number": "335",
+    "caba": true
+  },
+  {
+    "number": "336",
+    "caba": true
+  },
+  {
+    "number": "346",
+    "category": "alcohol_drugs"
+  },
+  {
+    "number": "351",
+    "category": "health_first_aid"
+  },
+  {
+    "number": "352",
+    "category": "health_first_aid"
+  },
+  {
+    "number": "353",
+    "category": "health_first_aid"
+  },
+  {
+    "number": "357",
+    "category": "health_first_aid"
+  },
+  {
+    "number": "358",
+    "category": "health_first_aid"
+  },
+  {
+    "number": "361",
+    "category": "health_first_aid"
+  },
+  {
+    "number": "362",
+    "category": "health_first_aid"
+  },
+  {
+    "number": "365",
+    "category": "signs"
+  },
+  {
+    "number": "366",
+    "category": "documents_law"
+  },
+  {
+    "number": "368",
+    "ru_fix": {
+      "question_ru": "Временная сигнализация (знаки) имеет нормативный приоритет над светофорами, если она изменяет обычный режим использования дороги."
+    }
+  },
+  {
+    "number": "376",
+    "category": "right_of_way",
+    "caba": true,
+    "answer_doubt": "По национальному закону 24.449 (ст. 41) на нерегулируемом перекрестке приоритет у едущего справа (вариант C); порядок «проспект > улица > переулок» действует только в CABA."
+  },
+  {
+    "number": "377",
+    "category": "right_of_way"
+  },
+  {
+    "number": "384",
+    "category": "overtaking"
+  },
+  {
+    "number": "385",
+    "caba": true
+  },
+  {
+    "number": "387",
+    "category": "overtaking"
+  },
+  {
+    "number": "393",
+    "category": "parking_maneuvers",
+    "caba": true
+  },
+  {
+    "number": "394",
+    "category": "parking_maneuvers"
+  },
+  {
+    "number": "398",
+    "caba": true
+  },
+  {
+    "number": "399",
+    "category": "speed_distance",
+    "caba": true
+  },
+  {
+    "number": "403",
+    "caba": true,
+    "answer_doubt": "По национальному закону 24.449 (ст. 51, п. e) у школ в часы входа и выхода предел 20 км/ч; ответ C взят из закона CABA 2148."
+  },
+  {
+    "number": "404",
+    "caba": true
+  },
+  {
+    "number": "406",
+    "category": "speed_distance"
+  },
+  {
+    "number": "414",
+    "category": "parking_maneuvers"
+  },
+  {
+    "number": "418",
+    "category": "parking_maneuvers"
+  },
+  {
+    "number": "420",
+    "category": "parking_maneuvers"
+  },
+  {
+    "number": "421",
+    "category": "parking_maneuvers"
+  },
+  {
+    "number": "424",
+    "caba": true
+  },
+  {
+    "number": "425",
+    "category": "vehicle_safety",
+    "caba": true
+  },
+  {
+    "number": "433",
+    "category": "driving_rules"
+  },
+  {
+    "number": "434",
+    "category": "driving_rules"
+  },
+  {
+    "number": "435",
+    "category": "driving_rules"
+  },
+  {
+    "number": "436",
+    "category": "road_safety_general"
+  },
+  {
+    "number": "437",
+    "category": "road_safety_general",
+    "ru_fix": {
+      "question_ru": "Превентивное или упреждающее вождение исходит из того, что все мы можем совершать ошибки, несмотря на знание правил и государственные кампании по повышению осведомленности."
+    }
+  },
+  {
+    "number": "438",
+    "category": "road_safety_general"
+  },
+  {
+    "number": "439",
+    "category": "road_safety_general"
+  },
+  {
+    "number": "441",
+    "category": "vehicle_safety"
+  },
+  {
+    "number": "442",
+    "category": "vehicle_safety"
+  },
+  {
+    "number": "443",
+    "category": "vehicle_safety"
+  },
+  {
+    "number": "444",
+    "category": "vehicle_safety"
+  },
+  {
+    "number": "445",
+    "category": "vehicle_safety"
+  },
+  {
+    "number": "446",
+    "category": "vehicle_safety",
+    "caba": true
+  },
+  {
+    "number": "450",
+    "category": "vehicle_safety"
+  },
+  {
+    "number": "451",
+    "category": "driving_rules"
+  },
+  {
+    "number": "452",
+    "category": "vehicle_safety"
+  },
+  {
+    "number": "454",
+    "category": "vehicle_safety"
+  },
+  {
+    "number": "455",
+    "category": "vehicle_safety",
+    "caba": true
+  },
+  {
+    "number": "458",
+    "category": "vehicle_safety",
+    "caba": true,
+    "answer_doubt": "По национальному закону 24.449 (ст. 40, п. g) на заднем сиденье должны ездить дети до 10 лет; 12 лет это норма закона CABA 2148."
+  },
+  {
+    "number": "459",
+    "category": "vehicle_safety"
+  },
+  {
+    "number": "460",
+    "category": "vehicle_safety",
+    "caba": true
+  }
+]

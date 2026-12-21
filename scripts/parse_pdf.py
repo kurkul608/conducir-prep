@@ -8,6 +8,7 @@ Output (default out_dir = data/pdf):
     img/x<xref>.<ext> images, deduplicated by PDF object id
 """
 
+import hashlib
 import json
 import re
 import sys
@@ -115,25 +116,26 @@ def parse(pdf_path: Path, out_dir: Path):
                         target = [o for o in q["options"] if o["ru"]]
                         (target[-1] if target else q["options"][-1])["ru"].append(t)
 
-        # images: assign each to the question on this page whose text overlaps it most
+        # images: get_image_info lists each placement with the xref actually drawn there
+        # (get_image_rects can report one xref at several places when the PDF reuses it)
         page_qs = [x for x in questions if x["page"] == page_no and x["y0"] is not None]
-        for img in page.get_images(full=True):
-            xref = img[0]
-            for rect in page.get_image_rects(xref):
-                best, best_overlap = None, 0
-                for cand in page_qs:
-                    overlap = min(rect.y1, cand["y1"] + 40) - max(rect.y0, cand["y0"] - 40)
-                    if overlap > best_overlap:
-                        best, best_overlap = cand, overlap
-                if best is None:
-                    continue
-                if xref not in saved:
-                    info = doc.extract_image(xref)
-                    name = f"x{xref}.{info['ext']}"
-                    (img_dir / name).write_bytes(info["image"])
-                    saved[xref] = name
-                if saved[xref] not in best["images"]:
-                    best["images"].append(saved[xref])
+        for info in page.get_image_info(xrefs=True):
+            xref, (_, y0, _, y1) = info["xref"], info["bbox"]
+            best, best_overlap = None, 0
+            for cand in page_qs:
+                overlap = min(y1, cand["y1"] + 40) - max(y0, cand["y0"] - 40)
+                if overlap > best_overlap:
+                    best, best_overlap = cand, overlap
+            if best is None or not xref:
+                continue
+            if xref not in saved:
+                img = doc.extract_image(xref)
+                # name by content, so identical pictures stored under different xrefs become one file
+                name = f"{hashlib.sha1(img['image']).hexdigest()[:12]}.{img['ext']}"
+                (img_dir / name).write_bytes(img["image"])
+                saved[xref] = name
+            if saved[xref] not in best["images"]:
+                best["images"].append(saved[xref])
 
     out = []
     for x in questions:
@@ -155,8 +157,27 @@ def parse(pdf_path: Path, out_dir: Path):
             "category": categorize(question_es, " ".join(o["text_es"] for o in options)),
         })
 
+    apply_overrides(out, out_dir / "overrides.json")
     (out_dir / "questions.json").write_text(json.dumps(out, ensure_ascii=False, indent=2))
     return out
+
+
+def apply_overrides(questions, path: Path):
+    """Manual fixes kept apart from the parser: {"<number>": {field: value, "options": {"C": {...}}}}."""
+    if not path.exists():
+        return
+    overrides = json.loads(path.read_text())
+    by_number = {q["number"]: q for q in questions}
+    for number, patch in overrides.items():
+        if number.startswith("_"):
+            continue
+        q = by_number[number]
+        for field, value in patch.items():
+            if field == "options":
+                for key, opt_patch in value.items():
+                    next(o for o in q["options"] if o["key"] == key).update(opt_patch)
+            else:
+                q[field] = value
 
 
 def report(qs):

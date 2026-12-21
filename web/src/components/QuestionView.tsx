@@ -89,12 +89,18 @@ export function QuestionView({ id, position, onAnswered, onNext, onPrev }: Props
           <Badge variant="secondary">{categoryLabel(q.category)}</Badge>
           {q.images.length > 0 && <Badge variant="outline">с картинкой</Badge>}
           {q.eliminatory && <Badge variant="destructive">(*) eliminatorio</Badge>}
+          {q.caba && (
+            <Badge variant="outline" title="Вопрос про Буэнос-Айрес (CABA): в Неукене может не встретиться или правило другое">
+              только CABA
+            </Badge>
+          )}
           <span className="ml-auto text-muted-foreground">
             {q.stats.attempts > 0
               ? `верно ${q.stats.correct} / ${q.stats.attempts} (${accuracy}%)`
               : 'ещё не отвечал'}
           </span>
         </div>
+        {!q.review && q.notes && <div className="rounded-md bg-muted p-3 text-sm">{q.notes}</div>}
         {q.review && (
           <div className="flex gap-2 rounded-md border border-amber-300 bg-amber-50 p-3 text-sm text-amber-900">
             <AlertTriangle className="mt-0.5 size-4 shrink-0" />

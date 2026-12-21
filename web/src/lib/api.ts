@@ -23,6 +23,7 @@ export type Question = {
   eliminatory: boolean
   notes: string
   review: boolean
+  caba: boolean
   stats: QuestionStats
 }
 
@@ -35,6 +36,7 @@ export type Filters = {
   category?: string
   status?: string
   image?: string
+  caba?: string
 }
 
 export type GroupStats = {

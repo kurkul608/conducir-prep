@@ -1,0 +1,307 @@
+[
+  {
+    "number": "1",
+    "category": "road_safety_general"
+  },
+  {
+    "number": "2",
+    "category": "road_safety_general",
+    "caba": true
+  },
+  {
+    "number": "6",
+    "category": "vulnerable_users"
+  },
+  {
+    "number": "10",
+    "caba": true
+  },
+  {
+    "number": "13",
+    "category": "vulnerable_users"
+  },
+  {
+    "number": "14",
+    "category": "vulnerable_users"
+  },
+  {
+    "number": "15",
+    "category": "vulnerable_users"
+  },
+  {
+    "number": "22",
+    "category": "right_of_way"
+  },
+  {
+    "number": "23",
+    "category": "right_of_way",
+    "ru_fix": {
+      "options": {
+        "B": "Мигнуть фарами, чтобы показать своё преимущественное право движения."
+      }
+    }
+  },
+  {
+    "number": "25",
+    "category": "signs"
+  },
+  {
+    "number": "26",
+    "caba": true
+  },
+  {
+    "number": "27",
+    "category": "driving_rules",
+    "caba": true
+  },
+  {
+    "number": "28",
+    "caba": true
+  },
+  {
+    "number": "29",
+    "caba": true,
+    "ru_fix": {
+      "options": {
+        "A": "Пересечение с линией Metrobús (выделенной автобусной полосой)."
+      }
+    }
+  },
+  {
+    "number": "31",
+    "category": "driving_rules",
+    "caba": true
+  },
+  {
+    "number": "33",
+    "caba": true
+  },
+  {
+    "number": "34",
+    "category": "vulnerable_users",
+    "caba": true
+  },
+  {
+    "number": "35",
+    "caba": true
+  },
+  {
+    "number": "36",
+    "caba": true
+  },
+  {
+    "number": "37",
+    "caba": true
+  },
+  {
+    "number": "40",
+    "category": "signs"
+  },
+  {
+    "number": "42",
+    "category": "vulnerable_users"
+  },
+  {
+    "number": "43",
+    "category": "vulnerable_users"
+  },
+  {
+    "number": "44",
+    "category": "road_safety_general"
+  },
+  {
+    "number": "45",
+    "caba": true
+  },
+  {
+    "number": "46",
+    "category": "road_safety_general",
+    "caba": true
+  },
+  {
+    "number": "50",
+    "caba": true
+  },
+  {
+    "number": "51",
+    "caba": true
+  },
+  {
+    "number": "52",
+    "caba": true
+  },
+  {
+    "number": "53",
+    "caba": true
+  },
+  {
+    "number": "55",
+    "caba": true,
+    "answer_doubt": "В Неукене «Alcohol Cero» 0,0 г/л для всех водителей бессрочно (закон 3384), ограничение не связано с 2 годами стажа."
+  },
+  {
+    "number": "57",
+    "caba": true,
+    "answer_doubt": "0,5 г/л действует только в CABA; в Неукене 0,0 г/л для всех (закон 3384), на национальном уровне тоже 0,0 (закон 27.714, изменил ст. 48 закона 24.449)."
+  },
+  {
+    "number": "62",
+    "category": "road_safety_general"
+  },
+  {
+    "number": "66",
+    "category": "road_safety_general"
+  },
+  {
+    "number": "68",
+    "ru_fix": {
+      "options": {
+        "B": "Остановиться и ждать указания регулировщика (сотрудника дорожной полиции), чтобы продолжить движение."
+      }
+    }
+  },
+  {
+    "number": "71",
+    "ru_fix": {
+      "options": {
+        "C": "Остановиться и ждать, пока шлагбаум поднимется, за исключением случаев, когда указание дает регулировщик (сотрудник дорожной полиции), так как это единственный уполномоченный орган."
+      }
+    }
+  },
+  {
+    "number": "76",
+    "category": "right_of_way"
+  },
+  {
+    "number": "80",
+    "caba": true
+  },
+  {
+    "number": "81",
+    "category": "signs",
+    "caba": true
+  },
+  {
+    "number": "82",
+    "caba": true
+  },
+  {
+    "number": "90",
+    "category": "right_of_way"
+  },
+  {
+    "number": "94",
+    "category": "right_of_way"
+  },
+  {
+    "number": "95",
+    "category": "right_of_way"
+  },
+  {
+    "number": "96",
+    "category": "right_of_way"
+  },
+  {
+    "number": "97",
+    "category": "right_of_way"
+  },
+  {
+    "number": "98",
+    "category": "right_of_way"
+  },
+  {
+    "number": "101",
+    "category": "right_of_way",
+    "caba": true,
+    "answer_doubt": "По ст. 41 закона 24.449 приоритет у едущего справа; приоритета проспекта среди исключений нет, это норма Кодекса CABA (закон 2148)."
+  },
+  {
+    "number": "106",
+    "category": "right_of_way"
+  },
+  {
+    "number": "107",
+    "caba": true,
+    "answer_doubt": "По ст. 41 закона 24.449 приоритет у едущего справа; приоритета проспекта среди исключений нет, это норма Кодекса CABA (закон 2148)."
+  },
+  {
+    "number": "110",
+    "category": "right_of_way"
+  },
+  {
+    "number": "111",
+    "category": "right_of_way"
+  },
+  {
+    "number": "117",
+    "category": "overtaking"
+  },
+  {
+    "number": "120",
+    "category": "overtaking"
+  },
+  {
+    "number": "125",
+    "category": "driving_rules"
+  },
+  {
+    "number": "127",
+    "category": "driving_rules"
+  },
+  {
+    "number": "128",
+    "category": "driving_rules",
+    "caba": true
+  },
+  {
+    "number": "129",
+    "category": "driving_rules",
+    "caba": true
+  },
+  {
+    "number": "135",
+    "caba": true
+  },
+  {
+    "number": "136",
+    "caba": true
+  },
+  {
+    "number": "137",
+    "caba": true
+  },
+  {
+    "number": "141",
+    "caba": true
+  },
+  {
+    "number": "142",
+    "caba": true
+  },
+  {
+    "number": "143",
+    "category": "speed_distance"
+  },
+  {
+    "number": "144",
+    "category": "speed_distance",
+    "caba": true,
+    "answer_doubt": "По ст. 51 закона 24.449 на городских перекрестках без светофора предел 30 км/ч без отдельного значения для проспектов; 40 км/ч, видимо, норма CABA."
+  },
+  {
+    "number": "149",
+    "category": "parking_maneuvers"
+  },
+  {
+    "number": "151",
+    "category": "parking_maneuvers"
+  },
+  {
+    "number": "153",
+    "category": "parking_maneuvers"
+  },
+  {
+    "number": "154",
+    "category": "parking_maneuvers"
+  }
+]

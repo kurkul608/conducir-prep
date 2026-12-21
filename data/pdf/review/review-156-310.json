@@ -1,0 +1,235 @@
+[
+ {
+  "number": "156",
+  "category": "parking_maneuvers"
+ },
+ {
+  "number": "157",
+  "caba": true
+ },
+ {
+  "number": "158",
+  "caba": true
+ },
+ {
+  "number": "159",
+  "caba": true
+ },
+ {
+  "number": "161",
+  "category": "parking_maneuvers"
+ },
+ {
+  "number": "162",
+  "caba": true
+ },
+ {
+  "number": "164",
+  "ru_fix": {
+   "options": {
+    "A": "За воображаемым продолжением линии срезанного угла здания (очавы), чтобы угол оставался свободным и не мешал обзору водителей."
+   }
+  }
+ },
+ {
+  "number": "165",
+  "category": "parking_maneuvers"
+ },
+ {
+  "number": "172",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "173",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "174",
+  "ru_fix": {
+   "question_ru": "Допустимы ли такие сигналы рукой?",
+   "options": {
+    "A": "Как дополнение к аварийной сигнализации и/или в чрезвычайной ситуации."
+   }
+  }
+ },
+ {
+  "number": "175",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "178",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "193",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "194",
+  "category": "road_safety_general"
+ },
+ {
+  "number": "195",
+  "category": "road_safety_general"
+ },
+ {
+  "number": "196",
+  "category": "driving_rules",
+  "answer_doubt": "По ст. 48 inc. x закона 24.449 буксировать может только спецтранспорт, но другие авто могут в случае форс-мажора жесткой сцепкой; ответ «только спецтранспорт» строже национального закона (верен для CABA/автомагистрали)."
+ },
+ {
+  "number": "197",
+  "category": "driving_rules",
+  "answer_doubt": "По ст. 48 inc. x закона 24.449 буксировать может только спецтранспорт, но другие авто могут в случае форс-мажора жесткой сцепкой; ответ «только спецтранспорт» строже национального закона (верен для CABA/автомагистрали)."
+ },
+ {
+  "number": "198",
+  "category": "driving_rules",
+  "caba": true
+ },
+ {
+  "number": "199",
+  "category": "driving_rules",
+  "caba": true
+ },
+ {
+  "number": "202",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "203",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "204",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "205",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "206",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "207",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "208",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "211",
+  "category": "vehicle_safety",
+  "caba": true
+ },
+ {
+  "number": "212",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "213",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "216",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "217",
+  "category": "vehicle_safety"
+ },
+ {
+  "number": "239",
+  "ru_fix": {
+   "question_ru": "Определите, что означает следующий вертикальный знак:"
+  }
+ },
+ {
+  "number": "264",
+  "ru_fix": {
+   "options": {
+    "C": "Начало полуавтомагистрали."
+   }
+  }
+ },
+ {
+  "number": "265",
+  "ru_fix": {
+   "options": {
+    "B": "Конец трассы."
+   }
+  }
+ },
+ {
+  "number": "267",
+  "category": "road_safety_general"
+ },
+ {
+  "number": "277",
+  "category": "road_safety_general",
+  "caba": true
+ },
+ {
+  "number": "278",
+  "category": "road_safety_general"
+ },
+ {
+  "number": "284",
+  "category": "road_safety_general"
+ },
+ {
+  "number": "286",
+  "category": "road_safety_general"
+ },
+ {
+  "number": "288",
+  "category": "vulnerable_users"
+ },
+ {
+  "number": "289",
+  "caba": true
+ },
+ {
+  "number": "291",
+  "category": "road_safety_general"
+ },
+ {
+  "number": "292",
+  "category": "road_safety_general"
+ },
+ {
+  "number": "298",
+  "caba": true
+ },
+ {
+  "number": "300",
+  "category": "vulnerable_users"
+ },
+ {
+  "number": "302",
+  "category": "vulnerable_users"
+ },
+ {
+  "number": "303",
+  "category": "vulnerable_users"
+ },
+ {
+  "number": "304",
+  "caba": true
+ },
+ {
+  "number": "307",
+  "category": "vulnerable_users"
+ },
+ {
+  "number": "309",
+  "category": "road_safety_general"
+ },
+ {
+  "number": "310",
+  "category": "documents_law"
+ }
+]

@@ -30,6 +30,7 @@ export function buildApp() {
     eliminatory: number
     notes: string
     review: number
+  caba: number
     attempts: number
     correct_count: number
     last_correct: number | null
@@ -61,6 +62,7 @@ export function buildApp() {
     eliminatory: !!r.eliminatory,
     notes: r.notes,
     review: !!r.review,
+  caba: !!r.caba,
     stats: {
       attempts: r.attempts,
       correct: r.correct_count,
@@ -76,10 +78,11 @@ export function buildApp() {
     category?: string
     status?: 'new' | 'wrong' | 'weak' | 'learned'
     image?: 'with' | 'without'
+    caba?: 'hide' | 'only'
   }
 
   app.get<{ Querystring: ListQuery }>('/api/questions', async (req) => {
-    const { source, ticket, category, status, image } = req.query
+    const { source, ticket, category, status, image, caba } = req.query
     const where: string[] = []
     const params: (string | number)[] = []
     if (source) {
@@ -96,6 +99,8 @@ export function buildApp() {
     }
     if (image === 'with') where.push("q.images != '[]'")
     if (image === 'without') where.push("q.images = '[]'")
+    if (caba === 'hide') where.push('q.caba = 0')
+    if (caba === 'only') where.push('q.caba = 1')
 
     const having: Record<string, string> = {
       new: 'attempts = 0',

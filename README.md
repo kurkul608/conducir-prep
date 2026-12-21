@@ -11,7 +11,7 @@ topics you get wrong most often.
 - Russian translation on demand (`T`). The app records whether you looked at it, so you can
   tell a Spanish problem from a rules problem
 - Answer history per question; status dots: new, wrong last time, weak (< 80%), learned
-- Filters: source (mandatory tickets 1–3 or the PDF bank), status, with/without picture, topic
+- Filters: source (mandatory tickets 1–3 or the PDF bank), status, with/without picture, region (hide CABA-only), topic
 - Stats by topic (weakest first), by ticket and by picture vs text-only
 - Keyboard: `A`–`E` or `1`–`5` answer, `T` translation, `Enter` / `→` next, `←` back
 
@@ -54,8 +54,16 @@ pnpm parse:pdf /path/to/conducir_es_ru.pdf
 pnpm seed
 ```
 
-Topics are assigned by keyword rules in `scripts/categorize.py` (PDF) and by hand for the
-mandatory tickets.
+The PDF bank was written for Buenos Aires city (CABA). 62 CABA-only questions (Metrobús,
+city law 2148, city statistics) are tagged and can be hidden with the "Без CABA" filter.
+
+Topics are first assigned by keyword rules in `scripts/categorize.py`, then corrected by a
+content review. Manual fixes on top of the parsed PDF (topics, CABA tags, Russian fixes,
+answer changes) live in `data/pdf/overrides.json` and are applied by the parser.
+`scripts/apply_review.py` merges review findings (`data/pdf/review/`) into that file.
+
+Disputed answers (sheet or PDF answer vs. national law 24.449) are listed in
+[docs/open-questions.md](docs/open-questions.md).
 
 ## Tests
 

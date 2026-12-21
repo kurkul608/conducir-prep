@@ -1301,8 +1301,8 @@
       },
       {
         "key": "5",
-        "text_es": "Señal circular, cortada por el borde (no visible)",
-        "text_ru": "Круглый знак, обрезан краем снимка (не виден)"
+        "text_es": "Señal circular cortada en la foto (en el ticket 2 la misma pregunta muestra 90: velocidad máxima)",
+        "text_ru": "Круглый знак, обрезан на фото (в билете 2 тот же вопрос показывает 90: максимальная скорость)"
       }
     ],
     "correct": [

@@ -1,147 +1,381 @@
 [
   {
-    "ticket": 3, "number": "1", "eliminatory": false,
+    "ticket": 3,
+    "number": "1",
+    "eliminatory": false,
     "question_es": "En que casos se podrá usar la marcha atrás?",
     "question_ru": "В каких случаях можно использовать задний ход?",
     "options": [
-      {"key": "A", "text_es": "Solo para estacionar, egresar de un garaje o calle sin salida.", "text_ru": "Только для парковки, выезда из гаража или из тупика."},
-      {"key": "B", "text_es": "Cuando se considere necesario", "text_ru": "Когда это сочтут необходимым"},
-      {"key": "C", "text_es": "Solo para subir a un garaje", "text_ru": "Только чтобы заехать в гараж"}
+      {
+        "key": "A",
+        "text_es": "Solo para estacionar, egresar de un garaje o calle sin salida.",
+        "text_ru": "Только для парковки, выезда из гаража или из тупика."
+      },
+      {
+        "key": "B",
+        "text_es": "Cuando se considere necesario",
+        "text_ru": "Когда это сочтут необходимым"
+      },
+      {
+        "key": "C",
+        "text_es": "Solo para subir a un garaje",
+        "text_ru": "Только чтобы заехать в гараж"
+      }
     ],
-    "correct": ["A"], "answer_source": "arrow", "image": null,
-    "category": "parking_maneuvers", "confidence": "high", "notes": ""
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "parking_maneuvers",
+    "confidence": "high",
+    "notes": ""
   },
   {
-    "ticket": 3, "number": "2", "eliminatory": false,
+    "ticket": 3,
+    "number": "2",
+    "eliminatory": false,
     "question_es": "Que distancia mínima se debe dejar para estacionar un vehículo próximo a una esquina?",
     "question_ru": "Какое минимальное расстояние нужно оставить при парковке автомобиля возле перекрестка (угла)?",
     "options": [
-      {"key": "A", "text_es": "A partir de los 3 m", "text_ru": "Начиная с 3 м"},
-      {"key": "B", "text_es": "A partir de la senda peatonal", "text_ru": "Начиная от пешеходного перехода"},
-      {"key": "C", "text_es": "A partir de la línea imaginaria de la prolongación de la ochava", "text_ru": "Начиная от воображаемой линии продолжения срезанного угла здания (ochava)"}
+      {
+        "key": "A",
+        "text_es": "A partir de los 3 m",
+        "text_ru": "Начиная с 3 м"
+      },
+      {
+        "key": "B",
+        "text_es": "A partir de la senda peatonal",
+        "text_ru": "Начиная от пешеходного перехода"
+      },
+      {
+        "key": "C",
+        "text_es": "A partir de la línea imaginaria de la prolongación de la ochava",
+        "text_ru": "Начиная от воображаемой линии продолжения срезанного угла здания (ochava)"
+      }
     ],
-    "correct": ["A"], "answer_source": "arrow", "image": null,
-    "category": "parking_maneuvers", "confidence": "high", "notes": ""
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "parking_maneuvers",
+    "confidence": "high",
+    "notes": ""
   },
   {
-    "ticket": 3, "number": "3", "eliminatory": false,
+    "ticket": 3,
+    "number": "3",
+    "eliminatory": false,
     "question_es": "Cuál es la velocidad mínima para los automóviles en una autopista?",
     "question_ru": "Какая минимальная скорость для легковых автомобилей на автомагистрали (autopista)?",
     "options": [
-      {"key": "A", "text_es": "40 km/h", "text_ru": "40 км/ч"},
-      {"key": "B", "text_es": "65 km/h", "text_ru": "65 км/ч"},
-      {"key": "C", "text_es": "100 km/h", "text_ru": "100 км/ч"}
+      {
+        "key": "A",
+        "text_es": "40 km/h",
+        "text_ru": "40 км/ч"
+      },
+      {
+        "key": "B",
+        "text_es": "65 km/h",
+        "text_ru": "65 км/ч"
+      },
+      {
+        "key": "C",
+        "text_es": "100 km/h",
+        "text_ru": "100 км/ч"
+      }
     ],
-    "correct": ["B"], "answer_source": "arrow", "image": null,
-    "category": "speed_distance", "confidence": "high", "notes": ""
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "speed_distance",
+    "confidence": "high",
+    "notes": ""
   },
   {
-    "ticket": 3, "number": "4", "eliminatory": false,
+    "ticket": 3,
+    "number": "4",
+    "eliminatory": false,
     "question_es": "Cuál es la velocidad máxima para un automóvil en una ruta?",
     "question_ru": "Какая максимальная скорость для легкового автомобиля на загородной дороге (ruta)?",
     "options": [
-      {"key": "A", "text_es": "100 km/h", "text_ru": "100 км/ч"},
-      {"key": "B", "text_es": "110 km/h", "text_ru": "110 км/ч"},
-      {"key": "C", "text_es": "120 km/h", "text_ru": "120 км/ч"}
+      {
+        "key": "A",
+        "text_es": "100 km/h",
+        "text_ru": "100 км/ч"
+      },
+      {
+        "key": "B",
+        "text_es": "110 km/h",
+        "text_ru": "110 км/ч"
+      },
+      {
+        "key": "C",
+        "text_es": "120 km/h",
+        "text_ru": "120 км/ч"
+      }
     ],
-    "correct": ["B"], "answer_source": "arrow", "image": null,
-    "category": "speed_distance", "confidence": "high", "notes": ""
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "speed_distance",
+    "confidence": "high",
+    "notes": ""
   },
   {
-    "ticket": 3, "number": "5", "eliminatory": false,
+    "ticket": 3,
+    "number": "5",
+    "eliminatory": false,
     "question_es": "Usted desea estacionar en bajada en una calle con pendiente pronunciada. ¿Qué debería hacer?",
     "question_ru": "Вы хотите припарковаться на спуске на улице с крутым уклоном. Что следует сделать?",
     "options": [
-      {"key": "A", "text_es": "Estacionar detrás de otro auto.", "text_ru": "Припарковаться за другой машиной."},
-      {"key": "B", "text_es": "Estacionar con dos ruedas sobre la acera.", "text_ru": "Припарковаться двумя колесами на тротуаре."},
-      {"key": "C", "text_es": "Dejar el volante girado hacia la acera.", "text_ru": "Оставить руль повернутым к тротуару."}
+      {
+        "key": "A",
+        "text_es": "Estacionar detrás de otro auto.",
+        "text_ru": "Припарковаться за другой машиной."
+      },
+      {
+        "key": "B",
+        "text_es": "Estacionar con dos ruedas sobre la acera.",
+        "text_ru": "Припарковаться двумя колесами на тротуаре."
+      },
+      {
+        "key": "C",
+        "text_es": "Dejar el volante girado hacia la acera.",
+        "text_ru": "Оставить руль повернутым к тротуару."
+      }
     ],
-    "correct": ["C"], "answer_source": "arrow", "image": null,
-    "category": "parking_maneuvers", "confidence": "high", "notes": ""
+    "correct": [
+      "C"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "parking_maneuvers",
+    "confidence": "high",
+    "notes": ""
   },
   {
-    "ticket": 3, "number": "6", "eliminatory": true,
+    "ticket": 3,
+    "number": "6",
+    "eliminatory": true,
     "question_es": "¿Cuál es el máximo de alcoholemia admitido para conducir un automóvil particular?",
     "question_ru": "Какой максимально допустимый уровень алкоголя в крови для управления частным легковым автомобилем?",
     "options": [
-      {"key": "A", "text_es": "0,0 gr. por litro de sangre.", "text_ru": "0,0 г на литр крови."},
-      {"key": "B", "text_es": "0.5 gr. por litro de sangre.", "text_ru": "0,5 г на литр крови."},
-      {"key": "C", "text_es": "1.5 gr. por litro de sangre.", "text_ru": "1,5 г на литр крови."}
+      {
+        "key": "A",
+        "text_es": "0,0 gr. por litro de sangre.",
+        "text_ru": "0,0 г на литр крови."
+      },
+      {
+        "key": "B",
+        "text_es": "0.5 gr. por litro de sangre.",
+        "text_ru": "0,5 г на литр крови."
+      },
+      {
+        "key": "C",
+        "text_es": "1.5 gr. por litro de sangre.",
+        "text_ru": "1,5 г на литр крови."
+      }
     ],
-    "correct": ["B"], "answer_source": "arrow", "image": null,
-    "category": "alcohol_drugs", "confidence": "high",
-    "notes": "На листе отмечено B (0,5). С 2023 г. в Аргентине действует национальный закон «Алкоголь ноль» (0,0), лист может быть устаревшим"
+    "correct": [
+      "A"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "alcohol_drugs",
+    "confidence": "high",
+    "notes": "На листе отмечено B (0,5), это устарело: в Неукене с июня 2023 действует закон 3384 «Alcohol Cero». Ответ A (0,0), решение Петра 21.12.2026."
   },
   {
-    "ticket": 3, "number": "7", "eliminatory": true,
+    "ticket": 3,
+    "number": "7",
+    "eliminatory": true,
     "question_es": "¿Dónde deben ir sentados los niños o el bebé cuando se conduce un vehículo?",
     "question_ru": "Где должны сидеть дети или младенец, когда ведется автомобиль?",
     "options": [
-      {"key": "A", "text_es": "En el asiento delantero derecho", "text_ru": "На правом переднем сиденье"},
-      {"key": "B", "text_es": "Sobre la rodilla del conductor o acompañante", "text_ru": "На коленях у водителя или пассажира"},
-      {"key": "C", "text_es": "En el asiento de atrás en una sillita si es un bebé, o con el cinturón de seguridad, si tiene más de 10 años", "text_ru": "На заднем сиденье: младенец в детском кресле, а ребенок старше 10 лет пристегнутым ремнем безопасности"}
+      {
+        "key": "A",
+        "text_es": "En el asiento delantero derecho",
+        "text_ru": "На правом переднем сиденье"
+      },
+      {
+        "key": "B",
+        "text_es": "Sobre la rodilla del conductor o acompañante",
+        "text_ru": "На коленях у водителя или пассажира"
+      },
+      {
+        "key": "C",
+        "text_es": "En el asiento de atrás en una sillita si es un bebé, o con el cinturón de seguridad, si tiene más de 10 años",
+        "text_ru": "На заднем сиденье: младенец в детском кресле, а ребенок старше 10 лет пристегнутым ремнем безопасности"
+      }
     ],
-    "correct": ["C"], "answer_source": "arrow", "image": null,
-    "category": "vehicle_safety", "confidence": "high", "notes": ""
+    "correct": [
+      "C"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "high",
+    "notes": ""
   },
   {
-    "ticket": 3, "number": "8", "eliminatory": false,
+    "ticket": 3,
+    "number": "8",
+    "eliminatory": false,
     "question_es": "A partir de qué edad los niños podrán sentarse en el asiento delantero del vehículo?",
     "question_ru": "С какого возраста дети могут сидеть на переднем сиденье автомобиля?",
     "options": [
-      {"key": "A", "text_es": "A partir de los 8 años", "text_ru": "С 8 лет"},
-      {"key": "B", "text_es": "A partir de los 10 años", "text_ru": "С 10 лет"},
-      {"key": "C", "text_es": "A partir de los 12 años", "text_ru": "С 12 лет"}
+      {
+        "key": "A",
+        "text_es": "A partir de los 8 años",
+        "text_ru": "С 8 лет"
+      },
+      {
+        "key": "B",
+        "text_es": "A partir de los 10 años",
+        "text_ru": "С 10 лет"
+      },
+      {
+        "key": "C",
+        "text_es": "A partir de los 12 años",
+        "text_ru": "С 12 лет"
+      }
     ],
-    "correct": ["B"], "answer_source": "arrow", "image": null,
-    "category": "vehicle_safety", "confidence": "high", "notes": ""
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "high",
+    "notes": ""
   },
   {
-    "ticket": 3, "number": "9", "eliminatory": false,
+    "ticket": 3,
+    "number": "9",
+    "eliminatory": false,
     "question_es": "Cuál es la distancia aproximada que se debe dejar un vehículo estacionado con relación al cordón?",
     "question_ru": "Какое примерное расстояние нужно оставлять между припаркованным автомобилем и бордюром?",
     "options": [
-      {"key": "A", "text_es": "20 cm", "text_ru": "20 см"},
-      {"key": "B", "text_es": "30 cm", "text_ru": "30 см"},
-      {"key": "C", "text_es": "50 cm", "text_ru": "50 см"}
+      {
+        "key": "A",
+        "text_es": "20 cm",
+        "text_ru": "20 см"
+      },
+      {
+        "key": "B",
+        "text_es": "30 cm",
+        "text_ru": "30 см"
+      },
+      {
+        "key": "C",
+        "text_es": "50 cm",
+        "text_ru": "50 см"
+      }
     ],
-    "correct": ["B"], "answer_source": "arrow", "image": null,
-    "category": "parking_maneuvers", "confidence": "high", "notes": ""
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "parking_maneuvers",
+    "confidence": "high",
+    "notes": ""
   },
   {
-    "ticket": 3, "number": "10", "eliminatory": false,
+    "ticket": 3,
+    "number": "10",
+    "eliminatory": false,
     "question_es": "Circular con vehículos que posean defensas delanteras, traseras y/o enganches que excedan los límites de los paragolpes o laterales de la carrocería:",
     "question_ru": "Езда на автомобилях с передними или задними защитными дугами (кенгурятниками) и/или фаркопами, которые выступают за пределы бамперов или боковин кузова:",
     "options": [
-      {"key": "A", "text_es": "Está permitido.", "text_ru": "Разрешена."},
-      {"key": "B", "text_es": "Está prohibido en todos los casos", "text_ru": "Запрещена во всех случаях"},
-      {"key": "C", "text_es": "Está permitido que sobresalgan hasta 30 cm", "text_ru": "Разрешено, если выступают не более чем на 30 см"}
+      {
+        "key": "A",
+        "text_es": "Está permitido.",
+        "text_ru": "Разрешена."
+      },
+      {
+        "key": "B",
+        "text_es": "Está prohibido en todos los casos",
+        "text_ru": "Запрещена во всех случаях"
+      },
+      {
+        "key": "C",
+        "text_es": "Está permitido que sobresalgan hasta 30 cm",
+        "text_ru": "Разрешено, если выступают не более чем на 30 см"
+      }
     ],
-    "correct": ["B"], "answer_source": "arrow", "image": null,
-    "category": "vehicle_safety", "confidence": "high",
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "high",
     "notes": "Слово «o» после «paragolpes» обрезано краем фото, восстановлено по смыслу"
   },
   {
-    "ticket": 3, "number": "11", "eliminatory": false,
+    "ticket": 3,
+    "number": "11",
+    "eliminatory": false,
     "question_es": "Según lo que surge del art. 30 de la ley 24.449 de los que se enumeran, cuál dispositivo de seguridad debe contener como mínimo un automotor?",
     "question_ru": "Согласно ст. 30 закона 24.449, какое из перечисленных устройств безопасности автомобиль должен иметь как минимум?",
     "options": [
-      {"key": "A", "text_es": "Cierre centralizado de puertas", "text_ru": "Центральный замок дверей"},
-      {"key": "B", "text_es": "Paragolpes y guardabarros", "text_ru": "Бамперы и брызговики (крылья)"},
-      {"key": "C", "text_es": "Levanta vidrios electrónico.", "text_ru": "Электростеклоподъемники."}
+      {
+        "key": "A",
+        "text_es": "Cierre centralizado de puertas",
+        "text_ru": "Центральный замок дверей"
+      },
+      {
+        "key": "B",
+        "text_es": "Paragolpes y guardabarros",
+        "text_ru": "Бамперы и брызговики (крылья)"
+      },
+      {
+        "key": "C",
+        "text_es": "Levanta vidrios electrónico.",
+        "text_ru": "Электростеклоподъемники."
+      }
     ],
-    "correct": ["B"], "answer_source": "arrow", "image": null,
-    "category": "vehicle_safety", "confidence": "high", "notes": ""
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "high",
+    "notes": ""
   },
   {
-    "ticket": 3, "number": "12", "eliminatory": false,
+    "ticket": 3,
+    "number": "12",
+    "eliminatory": false,
     "question_es": "El uso de cinturón de seguridad es:",
     "question_ru": "Использование ремня безопасности:",
     "options": [
-      {"key": "A", "text_es": "Optativo.", "text_ru": "Необязательно."},
-      {"key": "B", "text_es": "Obligatorio.", "text_ru": "Обязательно."}
+      {
+        "key": "A",
+        "text_es": "Optativo.",
+        "text_ru": "Необязательно."
+      },
+      {
+        "key": "B",
+        "text_es": "Obligatorio.",
+        "text_ru": "Обязательно."
+      }
     ],
-    "correct": ["B"], "answer_source": "arrow", "image": null,
-    "category": "vehicle_safety", "confidence": "high", "notes": ""
+    "correct": [
+      "B"
+    ],
+    "answer_source": "arrow",
+    "image": null,
+    "category": "vehicle_safety",
+    "confidence": "high",
+    "notes": ""
   }
 ]

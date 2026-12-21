@@ -306,8 +306,8 @@
     "answer_source": "arrow",
     "image": null,
     "category": "speed_distance",
-    "confidence": "high",
-    "notes": "Петр сверил с бумажным листом 21.12.2026: отмечено A (10 km/h). Закон 24.449 ст. 51 дает 30 km/h для перекрестка без светофора, но учим ответ с листа."
+    "confidence": "medium",
+    "notes": "Петр сверил с бумажным листом 21.12.2026: отмечено A (10 km/h). Закон 24.449 ст. 51 дает 30 km/h для перекрестка без светофора, но учим ответ с листа. Спорный ответ, см. docs/open-questions.md."
   },
   {
     "ticket": 2,
@@ -366,7 +366,7 @@
     "image": null,
     "category": "right_of_way",
     "confidence": "medium",
-    "notes": "Стрелка на уровне строки B. По закону на перекрёстке приоритет у пешеходов (A) — проверить."
+    "notes": "Стрелка на уровне строки B. По закону на перекрёстке приоритет у пешеходов (A) — проверить. Спорный ответ, см. docs/open-questions.md."
   },
   {
     "ticket": 2,
@@ -398,7 +398,7 @@
     "image": null,
     "category": "documents_law",
     "confidence": "medium",
-    "notes": "Стрелка явно у C. По тексту ст. 48 ñ) допускается исключение при форс-мажоре (B) — проверить."
+    "notes": "Стрелка явно у C. По тексту ст. 48 ñ) допускается исключение при форс-мажоре (B) — проверить. Спорный ответ, см. docs/open-questions.md."
   },
   {
     "ticket": 2,
@@ -429,13 +429,13 @@
       }
     ],
     "correct": [
-      "B"
+      "C"
     ],
     "answer_source": "arrow",
     "image": null,
     "category": "health_first_aid",
     "confidence": "medium",
-    "notes": "Стрелка между строками B и C, ближе к B; по смыслу верно B."
+    "notes": "Петр сверил с листом 21.12.2026: отмечено C. По смыслу правильнее B (не садиться за руль), см. docs/open-questions.md."
   },
   {
     "ticket": 2,
@@ -466,8 +466,8 @@
     "answer_source": "arrow",
     "image": null,
     "category": "driving_rules",
-    "confidence": "medium",
-    "notes": "Варианта C на листе нет (A, B, D). Стрелка между A и B, ближе к B."
+    "confidence": "high",
+    "notes": "Петр сверил с листом 21.12.2026: отмечено B. Варианта C на листе нет (A, B, D)."
   },
   {
     "ticket": 2,
@@ -1040,8 +1040,8 @@
     "answer_source": "arrow",
     "image": null,
     "category": "signs",
-    "confidence": "medium",
-    "notes": "Стрелка между B и C, ближе к C. По закону 24.449 порядок: агенты, знаки, разметка, закон (ближе к A) — проверить."
+    "confidence": "high",
+    "notes": "Петр сверил с листом 21.12.2026: отмечено C. Совпадает с билетом 1 №29."
   },
   {
     "ticket": 2,

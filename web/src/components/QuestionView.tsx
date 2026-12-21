@@ -100,7 +100,7 @@ export function QuestionView({ id, position, onAnswered, onNext, onPrev }: Props
             <AlertTriangle className="mt-0.5 size-4 shrink-0" />
             <div>
               <div className="font-medium">
-                {answerable ? 'Расшифровка с фото не 100% надёжна, сверь с листом' : 'На листе ответ не размечен'}
+                {answerable ? 'Ответ под вопросом: сверь с листом или с заметкой' : 'На листе ответ не размечен'}
               </div>
               {q.notes && <div className="mt-1">{q.notes}</div>}
             </div>

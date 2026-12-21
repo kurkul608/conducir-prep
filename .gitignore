@@ -6,3 +6,8 @@ db/
 __pycache__/
 # source PDF is not committed: parse it locally with `pnpm parse:pdf <path>`
 *.pdf
+
+# IDE
+.openidea/
+.idea/
+.vscode/

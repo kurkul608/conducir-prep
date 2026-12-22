@@ -104,13 +104,13 @@
       }
     ],
     "correct": [
-      "A"
+      "B"
     ],
     "answer_source": "dot",
     "image": null,
     "category": "speed_distance",
-    "confidence": "medium",
-    "notes": "Петр сверил с бумажным листом 21.12.2026: отмечено A (10 km/h). Закон 24.449 ст. 51 дает 30 km/h для перекрестка без светофора, но учим ответ с листа. Спорный ответ, см. docs/open-questions.md."
+    "confidence": "high",
+    "notes": "На листе отмечено A (10 km/h). Правильно B (30 km/h): ст. 51 e) 1 закона 24.449 «en las encrucijadas urbanas sin semáforo: nunca superior a 30 km/h». Решение Петра 21.12.2026: учим правильный ответ, а не отмеченный."
   },
   {
     "ticket": 1,
@@ -725,13 +725,13 @@
       }
     ],
     "correct": [
-      "A"
+      "B"
     ],
     "answer_source": "arrow",
     "image": null,
     "category": "parking_maneuvers",
-    "confidence": "medium",
-    "notes": "Номер и начало вопроса закрыты бликом («20-Si de…» не видно), начало вариантов A/B частично в бликах. Стрелка у A; по правилам обычно прижимаются к левому бордюру (B) — проверить. Спорный ответ, см. docs/open-questions.md."
+    "confidence": "high",
+    "notes": "На листе отмечено A (к центру улицы). Правильно B: ст. 43 b) закона 24.449 «circular desde treinta metros antes por el costado más próximo al giro a efectuar», при левом повороте это левая сторона. Решение Петра 21.12.2026: учим правильный ответ, а не отмеченный."
   },
   {
     "ticket": 1,
